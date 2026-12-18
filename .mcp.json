@@ -1,0 +1,8 @@
+{
+  "_comment": "Shared MCP skeleton, no secrets. Status honest: github connected; chrome-devtools/playwright installed not live-wired.",
+  "mcpServers": {
+    "github": {"command": "github-mcp", "args": []},
+    "chrome-devtools": {"command": "npx", "args": ["chrome-devtools-mcp"]},
+    "playwright": {"command": "npx", "args": ["@playwright/mcp"]}
+  }
+}
