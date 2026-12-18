@@ -1,0 +1,5 @@
+# Upstream cache is downloaded fresh by scripts/pull_upstream.py in CI and
+# locally; products reference upstream rule sets remotely. Never commit it.
+upstream-cache/
+__pycache__/
+*.pyc

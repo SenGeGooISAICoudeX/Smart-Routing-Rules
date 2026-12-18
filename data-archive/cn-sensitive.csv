@@ -1,0 +1,23 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+HK 香港,AI/科技,地区限制,Google,google.com.hk,108.177.122.94,443,https://google.com.hk,是-建议HK 香港,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致
+HK 香港,银行,地区限制,AirStar Bank,airstarbank.com,,443,https://airstarbank.com,未核实,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+HK 香港,银行,地区限制,BEA,hkbea.com,,443,https://hkbea.com,未核实,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+HK 香港,银行,地区限制,Bank of China (HK),bochk.com,202.127.174.52,443,https://bochk.com,未核实,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+HK 香港,金融,地区限制,Futu,futunn.com,119.28.218.206,443,https://futunn.com,是-建议HK 香港,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致
+HK 香港,银行,地区限制,HSBC,hsbc.com.hk,3.173.21.238;3.173.22.238;3.173.23.238,443,https://hsbc.com.hk,是-建议HK 香港,是,"锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致;标签补核2026-12-17:Loyalsoldier proxy-list收录(hsbc.com.hk),按proxy-list依据定gfw_lock=是"
+HK 香港,银行,地区限制,Hang Seng Bank,hangseng.com,3.173.21.238;3.173.22.238;3.173.23.238,443,https://hangseng.com,未核实,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+HK 香港,银行,地区限制,X,mox.com,108.157.150.118;108.157.150.122;108.157.150.17;108.157.150.85,443,https://mox.com,未核实,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+HK 香港,银行,地区限制,ZA Bank,za.group,170.33.13.114,443,https://za.group,未核实,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+HK 香港,金融,地区限制,moomoo/Futu,moomoo.com,43.130.170.246,443,https://moomoo.com,是-建议HK 香港,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致
+TW 台湾,自媒体/社交,地区限制,LINE,line.me,147.92.243.206,443,https://line.me,是-建议TW 台湾,是,锁区类型:锁区；CN敏感/锁区服务，须用对应地区出口
+TW 台湾,自媒体/社交,地区限制,巴哈姆特,gamer.com.tw,,443,https://gamer.com.tw,是-建议TW 台湾,是,锁区类型:锁区/地区限定；CN敏感/锁区服务，须用对应地区出口；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签核查2026-12-17:Loyalsoldier release gfw.txt收录(gamer.com.tw)
+TW 台湾,自媒体/社交,地区限制,PTT,ptt.cc,,443,https://ptt.cc,是-建议TW 台湾,是,锁区类型:审查/封锁；CN敏感/锁区服务，须用对应地区出口；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签核查2026-12-17:Loyalsoldier release gfw.txt收录(ptt.cc)
+HK 香港,新闻媒体,地区限制,香港01,hk01.com,,443,https://hk01.com,是-建议HK 香港,是,锁区类型:审查/敏感；CN敏感/锁区服务，须用对应地区出口；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签核查2026-12-17:Loyalsoldier release gfw.txt收录(hk01.com)
+HK 香港,新闻媒体,地区限制,明报,mingpao.com,,443,https://mingpao.com,是-建议HK 香港,是,锁区类型:审查/敏感；CN敏感/锁区服务，须用对应地区出口；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签核查2026-12-17:Loyalsoldier release gfw.txt收录(mingpao.com)
+MO 澳门,新闻媒体,地区限制,澳门日报,macaodaily.com,,443,https://macaodaily.com,是-建议MO 澳门,是,"锁区类型:地区限定；CN敏感/锁区服务，须用对应地区出口；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签补核2026-12-17:Loyalsoldier proxy-list收录(macaodaily.com),按proxy-list依据定gfw_lock=是"
+CN 中国大陆（对CN锁区）,自媒体/社交,地区限制,TikTok,tiktok.com,23.50.115.196;23.50.115.197;23.50.115.203;23.50.115.212;23.50.115.219,443,https://tiktok.com,是-建议US 美国,是-CN特别敏感,"TikTok对CN/HK锁区,含SIM/地区检测类限制,需美区等干净出口；锁区类型:出口限制：中国大陆IP不可用；CN敏感/锁区服务，须用对应地区出口"
+CN 中国大陆（对CN锁区）,AI,地区限制,OpenAI ChatGPT,chatgpt.com,104.18.32.47;172.64.155.209,443,https://chatgpt.com,是-建议US 美国,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；锁区类型:出口限制：中国大陆不在服务区；CN敏感/锁区服务，须用对应地区出口"
+CN 中国大陆（对CN锁区）,AI,地区限制,Anthropic Claude,claude.ai,160.79.104.10,443,https://claude.ai,是-建议US 美国,是-CN特别敏感,"Claude/Anthropic对CN严格锁区,需美区等干净出口；锁区类型:出口限制：中国大陆不在服务区；CN敏感/锁区服务，须用对应地区出口"
+CN 中国大陆（对CN锁区）,AI,地区限制,Google Gemini,gemini.google.com,,443,https://gemini.google.com,是-建议US 美国,是-CN特别敏感,"Google Gemini对CN严格锁区,需美区等干净出口；锁区类型:出口限制/封锁；CN敏感/锁区服务，须用对应地区出口；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签核查2026-12-17:Loyalsoldier release gfw.txt收录(google.com),原标否已更正"
+CN 中国大陆（对CN锁区）,流媒体,地区限制,Netflix,netflix.com,207.45.72.1;207.45.73.1,443,https://netflix.com,是-建议US 美国,是,锁区类型:锁区：中国大陆无服务；CN敏感/锁区服务，须用对应地区出口
+CN 中国大陆（对CN锁区）,流媒体,地区限制,Spotify,spotify.com,35.186.224.24,443,https://spotify.com,是-建议US 美国,是,锁区类型:锁区：中国大陆无服务；CN敏感/锁区服务，须用对应地区出口

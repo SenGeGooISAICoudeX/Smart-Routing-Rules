@@ -1,0 +1,6 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+NG 尼日利亚,金融/银行,支付,Flutterwave,flutterwave.com,162.159.141.80;172.66.1.76,443,https://flutterwave.com,未核实,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-finance 类目核查(2026-12-17), 精选主力域名;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录"
+KE 肯尼亚,金融/银行,支付,M-Pesa/Safaricom,safaricom.co.ke,45.223.18.17;45.223.28.17,443,https://safaricom.co.ke,未核实,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-finance 类目核查(2026-12-17), 精选主力域名;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录"
+ZA 南非,科技/云/开发者/电商,科技公司,Naspers,naspers.com,52.17.142.199,443,https://naspers.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+RU 俄罗斯,科技/云/开发者/电商,科技公司,Yandex,yandex.com,77.88.44.55;77.88.55.88;5.255.255.77;2a02:6b8:a::a,443,https://yandex.com,是-建议RU 俄罗斯,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(yandex.com),按proxy-list依据定gfw_lock=是"
+TR 土耳其,科技/云/开发者/电商,电商/本地生活,Trendyol,trendyol.com,104.16.150.136;104.16.151.136,443,https://trendyol.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录

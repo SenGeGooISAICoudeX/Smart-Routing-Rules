@@ -1,0 +1,17 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+CN 中国,国内直连,DNS/直连,12,,1.12.12.12/32,53 (DNS); 853 (DoT); 443 (DoH),,否,否,IP段条目
+CN 中国,国内直连,DNS/直连,29,,119.29.29.29/32,53 (DNS); 853 (DoT); 443 (DoH),,否,否,IP段条目
+CN 中国,国内直连,DNS/直连,5,,223.5.5.5/32,53 (DNS); 853 (DoT); 443 (DoH),,否,否,IP段条目
+CN 中国,国内直连,DNS/直连,6,,223.6.6.6/32,53 (DNS); 853 (DoT); 443 (DoH),,否,否,IP段条目
+CN 中国,国内直连,DNS/直连,Alibaba DNS,alidns.com,203.119.169.38,443 (DoH); 53 (DNS); 853 (DoT),https://alidns.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,国内直连,DNS/直连,Apple,geosite:apple-cn,,443,,否,否,"类目条目,无单一域名/IP"
+CN 中国,国内直连,DNS/直连,Binance,binance.com,54.238.202.200;54.65.238.49;57.180.149.184,443,https://binance.com,是-建议CN 中国,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,国内直连,DNS/直连,Binance,binance.info,54.238.202.200;54.65.238.49;57.180.149.184,443,https://binance.info,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,国内直连,DNS/直连,Binance,binance.me,54.238.202.200;54.65.238.49;57.180.149.184,443,https://binance.me,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,国内直连,DNS/直连,Binance,binance.org,13.225.165.48;13.225.165.77;13.32.54.128,443,https://binance.org,是-建议CN 中国,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,国内直连,DNS/直连,Binance,bnbstatic.com,,443,https://bnbstatic.com,是-建议CN 中国,否,解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次)
+CN 中国,国内直连,DNS/直连,Tencent DNSPod,doh.pub,1.12.12.12;120.53.53.53,443 (DoH); 53 (DNS); 853 (DoT),https://doh.pub,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,国内直连,DNS/直连,cn,geoip:cn,,443,,否,否,"类目条目,无单一域名/IP"
+CN 中国,国内直连,DNS/直连,cn,geosite:cn,,443,,否,否,"类目条目,无单一域名/IP"
+CN 中国,国内直连,DNS/直连,private,geoip:private,,443,,否,否,"类目条目,无单一域名/IP"
+CN 中国,国内直连,DNS/直连,private,geosite:private,,443,,否,否,"类目条目,无单一域名/IP"

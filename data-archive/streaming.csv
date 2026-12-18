@@ -1,0 +1,34 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+US 美国,流媒体/社交,短视频/视频,Amazon/Twitch,geosite:twitch,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+US 美国,流媒体/社交,短视频/视频,Amazon/Twitch,twitch.tv,151.101.130.167;151.101.194.167;151.101.2.167;151.101.66.167,443,https://twitch.tv,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,流媒体/社交,图文社交,GitHub,geosite:github,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+US 美国,流媒体/社交,图文社交,GitHub,github.com,40.121.125.160,443,https://github.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,流媒体/社交,图文社交,GitHub,githubassets.com,,443,https://githubassets.com,是-建议US 美国,未核实,解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次)
+US 美国,流媒体/社交,图文社交,GitHub,githubusercontent.com,,443,https://githubusercontent.com,是-建议US 美国,未核实,解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次)
+US 美国,流媒体/社交,图文社交,Meta/Instagram,cdninstagram.com,,443,https://cdninstagram.com,是-建议US 美国,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次)"
+US 美国,流媒体/社交,图文社交,Meta/Instagram,geosite:instagram,,443,,未核实,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；类目条目,无单一域名/IP"
+US 美国,流媒体/社交,图文社交,Meta/Instagram,instagram.com,57.144.220.34;2a03:2880:f365:22:face:b00c:0:4420,443,https://instagram.com,是-建议US 美国,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,流媒体/社交,图文社交,Meta/Threads,threads.com,157.240.11.52;2a03:2880:f309:c0:face:b00c:0:43fe,443,https://threads.com,是-建议US 美国,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,流媒体/社交,图文社交,Meta/Threads,threads.net,57.144.196.192;2a03:2880:f37e:c0:face:b00c:0:43fe,443,https://threads.net,是-建议US 美国,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,流媒体/社交,图文社交,Microsoft/LinkedIn,geosite:linkedin,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+US 美国,流媒体/社交,图文社交,Microsoft/LinkedIn,licdn.com,,443,https://licdn.com,是-建议US 美国,未核实,"解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签补核2026-12-17:Loyalsoldier proxy-list收录(licdn.com),按proxy-list依据定gfw_lock=是"
+US 美国,流媒体/社交,图文社交,Microsoft/LinkedIn,linkedin.com,130.211.32.14;2600:1901:0:d5ad::,443,https://linkedin.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,流媒体/社交,图文社交,Pinimg,pinimg.com,151.101.0.84;151.101.128.84;151.101.192.84;151.101.64.84,443,https://pinimg.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,流媒体/社交,图文社交,Pinterest,pinterest.com,151.101.0.84;151.101.128.84;151.101.192.84;151.101.64.84,443,https://pinterest.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,流媒体/社交,图文社交,Ttvnw,ttvnw.net,,443,https://ttvnw.net,是-建议US 美国,未核实,解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次)
+CN 中国,流媒体,音乐,QQ音乐,y.qq.com,1.62.64.109;101.72.192.121;101.72.192.67;116.162.172.68;116.162.172.71;119.167.147.51;121.29.3.105;175.43.203.50;218.61.165.132;218.61.165.133;219.154.249.90;221.204.15.61;58.144.227.182;58.144.227.60;2408:871a:5100:145:40::8,443,https://y.qq.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,流媒体,视频,优酷,youku.com,106.11.43.246;2408:4001:f00::1af;2408:4001:f00::3a;2408:4001:f10::8;2408:4001:f10::fd,443,https://youku.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,流媒体,视频,爱奇艺,iqiyi.com,110.242.75.40;110.242.75.41;110.242.75.42;110.242.75.43;202.108.14.11;202.108.14.124;202.108.14.125;202.108.14.130;202.108.14.2;202.108.14.4;2408:8706:0:4997::11;2408:8706:0:4997::12;2408:8706:0:4997::13;2408:8706:0:4997::2251;2408:8706:0:4997::c3f5;2408:8706:0:4997::f41c;2408:871a:2100:2fff:1000::4;2408:871a:2100:2fff:1000::5;2408:871a:2100:2fff:1000::6;2408:871a:2100:2fff:1000::7,443,https://iqiyi.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,流媒体,音乐,网易云音乐,music.163.com,103.135.240.77;103.135.240.78,443,https://music.163.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,流媒体,视频,腾讯视频,v.qq.com,1.62.64.109;101.72.192.121;101.72.192.67;116.162.172.68;119.167.147.51;121.29.3.105;122.193.250.54;123.6.33.57;175.43.203.50;218.61.165.132;218.61.165.133;219.154.249.90;42.231.138.54;58.144.227.182;2408:871a:5100:145:40::8;2408:8720:800:514:5e::9;2408:8726:1001:153:62::3;2408:8763:0:2b0:5e::1f,443,https://v.qq.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,流媒体,视频,芒果TV,mgtv.com,47.94.132.186,443,https://mgtv.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,流媒体,视频,Apple TV,tv.apple.com,151.101.131.6;151.101.195.6;151.101.3.6;151.101.67.6;2600:1406:3a00:981::2a1;2600:1406:3a00:982::2a1;2600:1406:3a00:985::2a1;2600:1406:3a00:98d::2a1;2600:1406:3a00:98f::2a1,443,https://tv.apple.com,是-建议US 美国,是,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(apple.com),按proxy-list依据定gfw_lock=是;cn_lock补核2026-12-17:Apple官方媒体服务可用性名单中中国大陆无Apple TV app/订阅,定cn_lock=是"
+US 美国,流媒体,视频,Disney+,disneyplus.com,34.110.155.89;2600:1901:0:84f4::80,443,https://disneyplus.com,是-建议US 美国,是,"IP为CDN/任cast动态解析结果，仅供参考;cn_lock补核2026-12-17:官方服务地区未含中国大陆,定cn_lock=是"
+US 美国,流媒体,视频,Hulu,hulu.com,23.48.224.105;23.48.224.108,443,https://hulu.com,是-建议US 美国,是,"IP为CDN/任cast动态解析结果，仅供参考;cn_lock补核2026-12-17:官方仅在美国提供,定cn_lock=是"
+US 美国,流媒体,视频,Max/HBO,max.com,108.156.85.116;108.156.85.27;108.156.85.53;108.156.85.62,443,https://max.com,是-建议US 美国,是,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(max.com),按proxy-list依据定gfw_lock=是;cn_lock补核2026-12-17:官方可用地区名单未含中国大陆,定cn_lock=是"
+US 美国,流媒体,视频,Netflix,netflix.com,207.45.72.1;207.45.73.1;2a00:86c0:2042::1;2a00:86c0:2043::1,443,https://netflix.com,是-建议US 美国,是,锁区类型:锁区：中国大陆无服务；CN敏感/锁区服务，须用对应地区出口；IP为CDN/任cast动态解析结果，仅供参考
+US 美国,流媒体,视频,Prime Video,primevideo.com,3.170.103.120;3.170.103.71;3.170.103.74;3.170.103.80,443,https://primevideo.com,是-建议US 美国,是,"IP为CDN/任cast动态解析结果，仅供参考;cn_lock补核2026-12-17:服务地区不含中国大陆,定cn_lock=是"
+US 美国,流媒体,视频,SoundCloud,soundcloud.com,52.84.150.35;52.84.150.39;52.84.150.52;52.84.150.57,443,https://soundcloud.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,流媒体,音乐,Spotify,spotify.com,35.186.224.24;2600:1901:1:7c5::,443,https://spotify.com,是-建议US 美国,是,锁区类型:锁区：中国大陆无服务；CN敏感/锁区服务，须用对应地区出口；IP为CDN/任cast动态解析结果，仅供参考
+SE 瑞典,流媒体,音乐,Spotify,open.spotify.com,151.101.195.42;151.101.3.42;151.101.67.42;151.101.131.42;2a04:4e42::810;2a04:4e42:200::810;2a04:4e42:400::810;2a04:4e42:600::810,443,https://open.spotify.com,是-建议SE 瑞典,是,"IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(spotify.com);cn_lock补核2026-12-17:官方可注册地区名单未含中国大陆,定cn_lock=是"
+AE 阿联酋,流媒体,音乐,Anghami,anghami.com,172.67.158.94;104.21.74.124,443,https://anghami.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录

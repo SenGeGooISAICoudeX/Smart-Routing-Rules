@@ -1,0 +1,162 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+GB 英国,AI/科技,大模型/应用,Google,google.co.uk,142.251.215.99;2607:f8b0:4001:c08::5e,443,https://google.co.uk,是-建议GB 英国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+HK 香港,AI/科技,大模型/应用,Google,google.com.hk,108.177.122.94;2607:f8b0:4002:c10::5e,443,https://google.com.hk,是-建议HK 香港,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致；IP为CDN/任cast动态解析结果，仅供参考
+JP 日本,AI/科技,大模型/应用,Google,google.co.jp,172.253.62.94;2607:f8b0:4006:823::2003,443,https://google.co.jp,是-建议JP 日本,未核实,IP为CDN/任cast动态解析结果，仅供参考
+SG 新加坡,AI/科技,大模型/应用,Google,google.com.sg,142.251.210.131;2607:f8b0:4009:815::2003,443,https://google.com.sg,是-建议SG 新加坡,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google,,108.177.0.0/17,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,Google,,142.250.0.0/15,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,Google,,172.217.0.0/16,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,Google,,172.253.0.0/16,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,Google,,173.194.0.0/16,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,Google,,34.0.0.0/9,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,Google,,35.184.0.0/13,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,Google,,35.192.0.0/12,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,Google,,35.208.0.0/12,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,Google,,35.224.0.0/12,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,Google,,35.240.0.0/13,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,Google,,66.102.0.0/20,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,Google,,74.125.0.0/16,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,104,,160.79.104.0/21,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,128,,209.85.128.0/17,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,142,,23.98.142.176/28,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,152,,52.230.152.0/24,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,160,,64.233.160.0/19,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,176,,13.65.176.224/28,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,180,,40.84.180.224/28,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,192,,216.58.192.0/19,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,192,,72.14.192.0/18,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,192,,8.35.192.0/20,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,2001:4860:4860::8844,,2001:4860:4860::8844/128,53 (DNS); 853 (DoT); 443 (DoH),,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,2001:4860:4860::8888,,2001:4860:4860::8888/128,53 (DNS); 853 (DoT); 443 (DoH),,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,202,,172.182.202.0/25,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,206,,20.171.206.0/24,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,207,,172.182.207.0/25,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,207,,20.171.207.0/24,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,208,,8.34.208.0/20,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,227,,74.7.227.0/25,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,228,,74.7.228.0/25,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,230,,74.7.230.0/25,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,231,,74.7.231.0/25,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,232,,74.7.232.0/25,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,241,,74.7.241.0/25,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,242,,74.7.242.0/25,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,243,,74.7.243.0/25,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,244,,74.7.244.0/25,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,2600:1900::,,2600:1900::/28,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,2607:6bc0::,,2607:6bc0::/32,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,2607:f8b0::,,2607:f8b0::/32,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,2a00:1450::,,2a00:1450::/32,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,2c0f:fb50::,,2c0f:fb50::/32,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,32,,216.239.32.0/19,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,4,,8.8.4.4/32,53 (DNS); 853 (DoT); 443 (DoH),,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,64,,66.249.64.0/19,443,,未核实,未核实,IP段条目
+US 美国,AI/科技,大模型/应用,8,,8.8.8.8/32,53 (DNS); 853 (DoT); 443 (DoH),,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,86,,132.196.86.0/24,443,,未核实,未核实,IP段条目
+US 美国,AI,大模型/应用,Anthropic,anthropic.auth0.com,104.18.37.18;172.64.150.238;2606:4700:4407::ac40:96ee;2a06:98c1:310b::6812:2512,443,https://anthropic.auth0.com,是-建议US 美国,是-CN特别敏感,"Claude/Anthropic对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,AI,大模型/应用,Anthropic,anthropic.com,160.79.104.10;2607:6bc0::10,443,https://anthropic.com,是-建议US 美国,是-CN特别敏感,"Claude/Anthropic对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,AI,大模型/应用,Anthropic,claude.ai,160.79.104.10;2607:6bc0::10,443,https://claude.ai,是-建议US 美国,是-CN特别敏感,"Claude/Anthropic对CN严格锁区,需美区等干净出口；锁区类型:出口限制：中国大陆不在服务区；CN敏感/锁区服务，须用对应地区出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,AI,大模型/应用,Anthropic,claude.app,160.79.104.10;2607:6bc0::10,443,https://claude.app,是-建议US 美国,是-CN特别敏感,"Claude/Anthropic对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,AI,大模型/应用,Anthropic,claude.com,160.79.104.10;2607:6bc0::10,443,https://claude.com,是-建议US 美国,是-CN特别敏感,"Claude/Anthropic对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,AI,大模型/应用,Anthropic,claudemcpclient.com,,443,https://claudemcpclient.com,是-建议US 美国,是-CN特别敏感,"Claude/Anthropic对CN严格锁区,需美区等干净出口；解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签补核2026-12-17:Loyalsoldier proxy-list收录(claudemcpclient.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Anthropic,claudeusercontent.com,160.79.104.10;2607:6bc0::10,443,https://claudeusercontent.com,是-建议US 美国,是-CN特别敏感,"Claude/Anthropic对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,AI,大模型/应用,Anthropic,geosite:anthropic,,443,,未核实,是-CN特别敏感,"Claude/Anthropic对CN严格锁区,需美区等干净出口；类目条目,无单一域名/IP"
+US 美国,AI,大模型/应用,Apple,apple-relay.cloudflare.com,162.159.194.66;162.159.196.66;172.64.68.66;172.64.69.66;2606:4700:101::a29f:c242;2606:4700:10f::a29f:c442;2606:4700:3055::ac40:4442;2606:4700:3056::ac40:4542,443,https://apple-relay.cloudflare.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(cloudflare.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Apple,apple-relay.fastly-edge.com,151.101.1.64;151.101.129.64;151.101.193.64;151.101.65.64;2a04:4e42:200::320;2a04:4e42:400::320;2a04:4e42:600::320;2a04:4e42::320,443,https://apple-relay.fastly-edge.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(fastly-edge.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Apple,guzzoni.apple.com,18.210.101.162,443,https://guzzoni.apple.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(apple.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Apple,smoot.apple.com,,443,https://smoot.apple.com,是-建议US 美国,未核实,"解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签补核2026-12-17:Loyalsoldier proxy-list收录(apple.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Arkose Labs,arkoselabs.com,13.249.182.29;13.249.182.34;13.249.182.62;13.249.182.92,443,https://arkoselabs.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI,大模型/应用,Auth0/Okta,auth0.com,104.18.37.18;172.64.150.238;2606:4700:4407::ac40:96ee;2a06:98c1:310b::6812:2512,443,https://auth0.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(auth0.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Auth0/Okta,auth0app.com,,443,https://auth0app.com,未核实,未核实,解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI,大模型/应用,Chat,chat.com,104.18.41.60;172.64.146.196;2606:4700:440a::6812:293c;2a06:98c1:3105::ac40:92c4,443,https://chat.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI,大模型/应用,Crixet,crixet.com,104.18.40.222;172.64.147.34;2606:4700:440b::6812:28de;2a06:98c1:3103::ac40:9322,443,https://crixet.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(crixet.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Cursor,cursor.com,76.76.21.21,443,https://cursor.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(cursor.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Cursor,cursor.sh,76.76.21.21,443,https://cursor.sh,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(cursor.sh),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Datadog,browser-intake-datadoghq.com,3.233.158.111;3.233.158.112;3.233.158.114;2600:1f18:24e6:b900:2d16:a724:7ca3:5c63;2600:1f18:24e6:b901:72e3:1bfe:b271:96b2;2600:1f18:24e6:b902:a46c:a4a6:87fe:c14c,443,https://browser-intake-datadoghq.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录;标签补核2026-12-17:Loyalsoldier proxy-list收录(full:browser-intake-datadoghq.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Datadog,datadoghq.com,13.249.141.128;13.249.141.37;13.249.141.57;13.249.141.96,443,https://datadoghq.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI/科技,大模型/应用,Doubleclick,doubleclick.net,142.251.34.78;2607:f8b0:4023:141d::64;2607:f8b0:4023:141d::65;2607:f8b0:4023:141d::8a;2607:f8b0:4023:141d::8b,443,https://doubleclick.net,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(doubleclick.net),按proxy-list依据定gfw_lock=是"
+US 美国,AI/科技,大模型/应用,G,g.co,142.251.163.100;142.251.163.101;142.251.163.102;142.251.163.113;142.251.163.138;142.251.163.139;2607:f8b0:4001:c00::64;2607:f8b0:4001:c00::65;2607:f8b0:4001:c00::71;2607:f8b0:4001:c00::8a,443,https://g.co,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Goo,goo.gl,192.178.209.100;192.178.209.101;192.178.209.102;192.178.209.113;192.178.209.138;192.178.209.139;2607:f8b0:4023:1429::66;2607:f8b0:4023:1429::71;2607:f8b0:4023:1429::8a;2607:f8b0:4023:1429::8b,443,https://goo.gl,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google,ai.google.dev,192.178.210.100;192.178.210.101;192.178.210.102;192.178.210.113;192.178.210.138;192.178.210.139;2607:f8b0:4001:c16::64;2607:f8b0:4001:c16::65;2607:f8b0:4001:c16::66;2607:f8b0:4001:c16::8b,443,https://ai.google.dev,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google,android.com,142.250.113.103;142.250.113.104;142.250.113.105;142.250.113.106;142.250.113.147;142.250.113.99;2607:f8b0:4023:100f::63;2607:f8b0:4023:100f::67;2607:f8b0:4023:100f::68;2607:f8b0:4023:100f::93,443,https://android.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google,antigravity.google,34.111.134.1,443,https://antigravity.google,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI/科技,大模型/应用,Google,deepmind.google,216.239.32.21;216.239.34.21;216.239.36.21;216.239.38.21;2001:4860:4802:32::15;2001:4860:4802:34::15;2001:4860:4802:36::15;2001:4860:4802:38::15,443,https://deepmind.google,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI/科技,大模型/应用,Google,firebaseio.com,,443,https://firebaseio.com,是-建议US 美国,未核实,解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次)
+US 美国,AI/科技,大模型/应用,Google,geosite:google,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+US 美国,AI/科技,大模型/应用,Google,geosite:google-gemini,,443,,未核实,是-CN特别敏感,"Google Gemini对CN严格锁区,需美区等干净出口；类目条目,无单一域名/IP"
+US 美国,AI/科技,大模型/应用,Google,ggpht.com,,443,https://ggpht.com,是-建议US 美国,未核实,解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次)
+US 美国,AI/科技,大模型/应用,Google,gmail.com,142.250.189.133;2607:f8b0:4023:1425::11;2607:f8b0:4023:1425::12;2607:f8b0:4023:1425::13;2607:f8b0:4023:1425::53,443,https://gmail.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google,google-analytics.com,142.250.9.103;142.250.9.104;142.250.9.105;142.250.9.106;142.250.9.147;142.250.9.99;2607:f8b0:4005:818::2004,443,https://google-analytics.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(google-analytics.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI/科技,大模型/应用,Google,google.com,142.250.217.14;2607:f8b0:4001:c7d::64;2607:f8b0:4001:c7d::65;2607:f8b0:4001:c7d::66;2607:f8b0:4001:c7d::71,443,https://google.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google,googleapis.com,172.253.135.103;172.253.135.104;172.253.135.105;172.253.135.106;172.253.135.147;172.253.135.99;2607:f8b0:4005:809::2004,443,https://googleapis.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google,googleblog.com,142.251.34.65;2607:f8b0:4004:c08::84,443,https://googleblog.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google,googlemail.com,173.194.64.17;173.194.64.18;173.194.64.19;173.194.64.83;2607:f8b0:4002:c0f::11;2607:f8b0:4002:c0f::12;2607:f8b0:4002:c0f::13;2607:f8b0:4002:c0f::53,443,https://googlemail.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google,googlesyndication.com,142.251.218.228;2607:f8b0:4006:80e::2004,443,https://googlesyndication.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(googlesyndication.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI/科技,大模型/应用,Google,googletagmanager.com,172.253.156.97;2607:f8b0:4001:c76::61,443,https://googletagmanager.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(googletagmanager.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI/科技,大模型/应用,Google,googleusercontent.com,192.178.219.132;2607:f8b0:4001:c81::84,443,https://googleusercontent.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google,googlevideo.com,192.178.155.103;192.178.155.104;192.178.155.105;192.178.155.106;192.178.155.147;192.178.155.99;2607:f8b0:4004:c07::67;2607:f8b0:4004:c07::68;2607:f8b0:4004:c07::6a;2607:f8b0:4004:c07::93,443,https://googlevideo.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google,gstatic.com,192.178.214.120;192.178.214.94;2607:f8b0:4002:c1b::5e;2607:f8b0:4002:c1b::78,443,https://gstatic.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google,labs.google,142.251.108.141;2607:f8b0:4005:808::2011,443,https://labs.google,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI,大模型/应用,Google,storage.googleapis.com,104.154.124.27;104.154.125.27;34.144.170.27;34.144.171.27;34.153.2.27;34.153.3.27;34.3.0.27;34.3.1.27;2600:1901:4020:1b00::;2600:1901:4021:1b00::;2600:1901:4022:1b00::;2600:1901:4023:1b00::,443,https://storage.googleapis.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google,withgoogle.com,142.250.112.100;142.250.112.101;142.250.112.102;142.250.112.113;142.250.112.138;142.250.112.139;2607:f8b0:4023:1015::64;2607:f8b0:4023:1015::65;2607:f8b0:4023:1015::66;2607:f8b0:4023:1015::71,443,https://withgoogle.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google DeepMind,deepmind.com,216.239.32.21;216.239.34.21;216.239.36.21;216.239.38.21;2001:4860:4802:32::15;2001:4860:4802:34::15;2001:4860:4802:36::15;2001:4860:4802:38::15,443,https://deepmind.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google/YouTube,geosite:youtube,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+US 美国,AI/科技,大模型/应用,Google/YouTube,youtu.be,142.251.210.142;2607:f8b0:4006:80e::200e,443,https://youtu.be,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Google/YouTube,youtube.com,142.251.150.4;142.251.151.4;142.251.152.4;142.251.153.4;142.251.154.4;142.251.155.4;142.251.156.4;142.251.157.4;2001:4860:4826:400::;2001:4860:4827:400::;2001:4860:4828:400::;2001:4860:4829:400::;2001:4860:482a:400::;2001:4860:482b:400::;2001:4860:482c:400::;2001:4860:482d:400::,443,https://youtube.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI/科技,大模型/应用,Gvt1,gvt1.com,,443,https://gvt1.com,是-建议US 美国,未核实,解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次)
+US 美国,AI/科技,大模型/应用,Gvt2,gvt2.com,,443,https://gvt2.com,是-建议US 美国,未核实,"解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签补核2026-12-17:Loyalsoldier proxy-list收录(gvt2.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI/科技,大模型/应用,Gvt3,gvt3.com,,443,https://gvt3.com,是-建议US 美国,未核实,解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次)
+US 美国,AI,大模型/应用,Intercom,intercom.io,52.85.78.117;52.85.78.28;52.85.78.81;52.85.78.83,443,https://intercom.io,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(intercom.io),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Intercom,intercomcdn.com,13.226.251.22;13.226.251.35;13.226.251.71;13.226.251.79,443,https://intercomcdn.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(intercomcdn.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,LaunchDarkly,launchdarkly.com,15.197.167.90;3.33.186.135,443,https://launchdarkly.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI,大模型/应用,LiveKit,host.livekit.cloud,,443,https://host.livekit.cloud,是-建议US 美国,未核实,"解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签补核2026-12-17:Loyalsoldier proxy-list收录(host.livekit.cloud),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,LiveKit,turn.livekit.cloud,161.115.178.158;161.115.179.127,443,https://turn.livekit.cloud,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(turn.livekit.cloud),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Meta AI,llama.com,57.144.74.141;2a03:2880:f32b:90:face:b00c:0:2,443,https://llama.com,是-建议US 美国,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(llama.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Meta AI,meta.ai,157.240.241.7;2a03:2880:f32b:84:face:b00c:0:829c,443,https://meta.ai,是-建议US 美国,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,AI,大模型/应用,Oaistatic,oaistatic.com,104.18.41.158;172.64.146.98;2a06:98c1:3108::6812:299e;2a06:98c1:310b::ac40:9262,443,https://oaistatic.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(oaistatic.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Oaiusercontent,oaiusercontent.com,,443,https://oaiusercontent.com,是-建议US 美国,未核实,"解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签补核2026-12-17:Loyalsoldier proxy-list收录(oaiusercontent.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,OpenAI,chatgpt.com,104.18.32.47;172.64.155.209;2606:4700:4408::ac40:9bd1;2a06:98c1:3101::6812:202f,443,https://chatgpt.com,是-建议US 美国,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；锁区类型:出口限制：中国大陆不在服务区；CN敏感/锁区服务，须用对应地区出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,AI,大模型/应用,OpenAI,chatgpt.livekit.cloud,161.115.178.158;161.115.179.127,443,https://chatgpt.livekit.cloud,是-建议US 美国,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(chatgpt.livekit.cloud),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,OpenAI,chatgpt.site,104.18.22.186;104.18.23.186;2606:4700::6812:16ba;2606:4700::6812:17ba,443,https://chatgpt.site,是-建议US 美国,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,AI,大模型/应用,OpenAI,geosite:openai,,443,,未核实,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；类目条目,无单一域名/IP"
+US 美国,AI,大模型/应用,OpenAI,observeit.net,,443,https://observeit.net,未核实,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录"
+US 美国,AI,大模型/应用,OpenAI,openai.com,104.18.33.45;172.64.154.211,443,https://openai.com,是-建议US 美国,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,AI,大模型/应用,OpenAI,openai.org,,443,https://openai.org,是-建议US 美国,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签补核2026-12-17:Loyalsoldier proxy-list收录(openai.org),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,OpenAI,openai.qualtrics.com,184.29.36.36,443,https://openai.qualtrics.com,是-建议US 美国,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录;标签补核2026-12-17:Loyalsoldier proxy-list收录(full:openai.qualtrics.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,OpenAI,openaiapi-site.azureedge.net,150.171.110.3;2603:1061:14:46::1,443,https://openaiapi-site.azureedge.net,是-建议US 美国,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(azureedge.net),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,OpenAI,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,150.171.110.210;2603:1061:14:91::1,443,https://openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,是-建议US 美国,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(azurefd.net),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,OpenAI,openaicom.imgix.net,151.101.130.208;151.101.194.208;151.101.2.208;151.101.66.208;2a04:4e42:200::720;2a04:4e42:400::720;2a04:4e42:600::720;2a04:4e42::720,443,https://openaicom.imgix.net,是-建议US 美国,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(imgix.net),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,OpenAI,openaicomproductionae4b.blob.core.windows.net,20.60.30.68,443,https://openaicomproductionae4b.blob.core.windows.net,是-建议US 美国,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(windows.net),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,OpenAI,production-openaicom-storage.azureedge.net,150.171.109.117;2603:1061:14:110::1,443,https://production-openaicom-storage.azureedge.net,是-建议US 美国,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(azureedge.net),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,OpenAI,sora.com,104.18.39.16;172.64.148.240;2606:4700:4409::ac40:94f0;2606:4700:440d::6812:2710,443,https://sora.com,是-建议US 美国,是-CN特别敏感,"OpenAI对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,AI/科技,大模型/应用,Recaptcha,recaptcha.net,142.250.217.99;2607:f8b0:4004:c29::5e,443,https://recaptcha.net,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(recaptcha.net),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Searchgpt,searchgpt.com,104.18.38.21;172.64.149.235;2606:4700:440b::6812:2615;2a06:98c1:3105::ac40:95eb,443,https://searchgpt.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(searchgpt.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Segment,segment.io,34.212.89.212;44.240.66.106;44.244.86.80,443,https://segment.io,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI,大模型/应用,Sentry,sentry.io,34.111.148.117;34.8.226.60,443,https://sentry.io,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(sentry.io),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Statsig,featuregates.org,34.128.128.0,443,https://featuregates.org,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI,大模型/应用,Statsig,oaistatsig.com,104.18.42.153;172.64.145.103;2606:4700:4401::6812:2a99;2606:4700:440d::ac40:9167,443,https://oaistatsig.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(oaistatsig.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Statsig,statsigapi.net,34.128.128.0,443,https://statsigapi.net,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI,大模型/应用,Stripe,stripe.com,198.137.150.111;198.202.176.111,443,https://stripe.com,是-建议US 美国,是,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(stripe.com),按proxy-list依据定gfw_lock=是;cn_lock补核2026-12-17:官方支持国家/地区名单未含中国大陆(香港在列),定cn_lock=是"
+US 美国,AI/科技,大模型/应用,Xn--ngstr-lra8j,xn--ngstr-lra8j.com,,443,https://xn--ngstr-lra8j.com,是-建议US 美国,未核实,解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次)
+US 美国,AI/科技,大模型/应用,Ytimg,ytimg.com,,443,https://ytimg.com,是-建议US 美国,未核实,解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次)
+US 美国,AI,大模型/应用,hCaptcha,hcaptcha.com,104.19.229.21;104.19.230.21,443,https://hcaptcha.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(hcaptcha.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,xAI,grok.com,104.18.28.234;104.18.29.234;2606:4700::6812:1cea;2606:4700::6812:1dea,443,https://grok.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI,大模型/应用,xAI,x.ai,104.18.18.80;104.18.19.80;2606:4700::6812:1250;2606:4700::6812:1350,443,https://x.ai,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+FR 法国,AI,大模型/应用,Mistral AI,mistral.ai,162.159.142.207;172.66.2.203;2606:4700:7::2c3;2a06:98c1:58::2c3,443,https://mistral.ai,是-建议FR 法国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI,大模型/应用,Cerebras,cerebras.ai,76.76.21.21,443,https://cerebras.ai,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI,大模型/应用,Character.AI,character.ai,104.18.222.226;104.18.223.226;2606:4700::6812:dee2;2606:4700::6812:dfe2,443,https://character.ai,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI,大模型/应用,Cohere,cohere.com,76.76.21.21,443,https://cohere.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI,大模型/应用,DeepAI,deepai.org,13.227.47.119;13.227.47.129;13.227.47.35;13.227.47.64;2600:9000:215a:1600:14:1028:f240:93a1;2600:9000:215a:4200:14:1028:f240:93a1;2600:9000:215a:5c00:14:1028:f240:93a1;2600:9000:215a:6200:14:1028:f240:93a1;2600:9000:215a:7200:14:1028:f240:93a1;2600:9000:215a:9e00:14:1028:f240:93a1;2600:9000:215a:b000:14:1028:f240:93a1;2600:9000:215a:bc00:14:1028:f240:93a1,443,https://deepai.org,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI,大模型/应用,ElevenLabs,elevenlabs.io,34.54.252.193,443,https://elevenlabs.io,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(elevenlabs.io),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Fireworks AI,fireworks.ai,76.76.21.21,443,https://fireworks.ai,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI,大模型/应用,Groq,groq.com,64.239.109.193,443,https://groq.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(groq.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,开源社区,Hugging Face,huggingface.co,3.170.185.14;3.170.185.25;3.170.185.33;3.170.185.35;2600:9000:24ba:4400:17:b174:6d00:93a1;2600:9000:24ba:4800:17:b174:6d00:93a1;2600:9000:24ba:ac00:17:b174:6d00:93a1;2600:9000:24ba:ae00:17:b174:6d00:93a1;2600:9000:24ba:ba00:17:b174:6d00:93a1;2600:9000:24ba:c800:17:b174:6d00:93a1;2600:9000:24ba:e00:17:b174:6d00:93a1;2600:9000:24ba:ec00:17:b174:6d00:93a1,443,https://huggingface.co,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI,大模型/应用,Midjourney,midjourney.com,104.18.33.217;172.64.154.39;2606:4700:440a::6812:21d9;2606:4700:440c::ac40:9a27,443,https://midjourney.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(midjourney.com),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,OpenRouter,openrouter.ai,104.18.2.115;104.18.3.115;2606:4700::6812:273;2606:4700::6812:373,443,https://openrouter.ai,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(openrouter.ai),按proxy-list依据定gfw_lock=是"
+US 美国,AI,大模型/应用,Perplexity,perplexity.ai,104.18.26.48;104.18.27.48;2606:4700::6812:1a30;2606:4700::6812:1b30,443,https://perplexity.ai,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI,大模型/应用,Poe/Quora,poe.com,162.159.152.17;162.159.153.247,443,https://poe.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,AI,大模型/应用,Replicate,replicate.com,104.18.2.60;104.18.3.60;2606:4700::6812:23c;2606:4700::6812:33c,443,https://replicate.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI,大模型/应用,Runway,runwayml.com,76.76.21.21,443,https://runwayml.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI,大模型/应用,Stability AI,stability.ai,198.185.159.144;198.185.159.145;198.49.23.144;198.49.23.145,443,https://stability.ai,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI,大模型/应用,Together AI,together.ai,198.202.211.1,443,https://together.ai,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,AI,大模型/应用,You.com,you.com,104.18.41.176;172.64.146.80;2a06:98c1:3105::ac40:9250;2a06:98c1:310b::6812:29b0,443,https://you.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+FR 法国,AI,大模型/应用,Mistral AI,chat.mistral.ai,141.101.90.105;141.101.90.106;141.101.90.107;141.101.90.104;2a06:98c1:3200::90:81;2a06:98c1:3200::90:82;2a06:98c1:3200::90:80;2a06:98c1:3200::90:83,443,https://chat.mistral.ai,是-建议FR 法国,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(mistral.ai)

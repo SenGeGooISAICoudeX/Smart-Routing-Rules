@@ -1,0 +1,10 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+KR 韩国,自媒体/社交,即时通讯,Kakao,geosite:kakao,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+KR 韩国,自媒体/社交,即时通讯,Kakao,kakao.com,121.53.93.60;211.242.11.41;211.249.251.46,443,https://kakao.com,是-建议KR 韩国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+KR 韩国,自媒体/社交,即时通讯,Kakao,kakaocdn.net,,443,https://kakaocdn.net,是-建议KR 韩国,未核实,"解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签补核2026-12-17:Loyalsoldier proxy-list收录(kakaocdn.net),按proxy-list依据定gfw_lock=是"
+KR 韩国,自媒体/社交,即时通讯,KakaoTalk,kakaotalk.com,211.183.223.11;121.53.221.97;211.183.211.19,443,https://kakaotalk.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+KR 韩国,科技/云/开发者/电商,科技公司,LG,lg.com,13.248.146.151;76.223.18.25,443,https://lg.com,是-建议KR 韩国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(lg.com),按proxy-list依据定gfw_lock=是"
+KR 韩国,科技/云/开发者/电商,硬件/消费电子,Samsung,samsung.com,211.45.27.231,443,https://samsung.com,是-建议KR 韩国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(samsung.com),按proxy-list依据定gfw_lock=是"
+KR 韩国,科技/云/开发者/电商,科技公司,Naver,naver.com,223.130.200.236;223.130.200.219;223.130.192.247;223.130.192.248,443,https://naver.com,是-建议KR 韩国,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(naver.com)
+KR 韩国,科技/云/开发者/电商,电商/本地生活,Coupang,coupang.com,54.239.180.19;54.239.180.80;54.239.180.116;54.239.180.82,443,https://coupang.com,是-建议KR 韩国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(coupang.com),按proxy-list依据定gfw_lock=是"
+KR 韩国,新闻/媒体,通讯社,Yonhap,yna.co.kr,211.33.130.21,443,https://yna.co.kr,未核实,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-media 类目核查(2026-12-17), 精选主力域名;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录"

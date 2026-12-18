@@ -1,0 +1,16 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+HK 香港,AI/科技,大模型/应用,Google,google.com.hk,108.177.122.94;2607:f8b0:4002:c10::5e,443,https://google.com.hk,是-建议HK 香港,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致；IP为CDN/任cast动态解析结果，仅供参考
+HK 香港,银行,银行,AirStar Bank,airstarbank.com,,443,https://airstarbank.com,未核实,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致；解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+HK 香港,银行,银行,BEA,hkbea.com,,443,https://hkbea.com,未核实,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致；解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+HK 香港,银行,银行,Bank of China (HK),bochk.com,202.127.174.52,443,https://bochk.com,未核实,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致；IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+HK 香港,金融,银行,Futu,futunn.com,119.28.218.206,443,https://futunn.com,是-建议HK 香港,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致；IP为CDN/任cast动态解析结果，仅供参考
+HK 香港,银行,银行,HSBC,hsbc.com.hk,3.173.21.238;3.173.22.238;3.173.23.238,443,https://hsbc.com.hk,是-建议HK 香港,是,"锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致；IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(hsbc.com.hk),按proxy-list依据定gfw_lock=是"
+HK 香港,银行,银行,Hang Seng Bank,hangseng.com,3.173.21.238;3.173.22.238;3.173.23.238,443,https://hangseng.com,未核实,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致；IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+HK 香港,银行,银行,X,mox.com,108.157.150.118;108.157.150.122;108.157.150.17;108.157.150.85,443,https://mox.com,未核实,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致；IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+HK 香港,银行,银行,ZA Bank,za.group,170.33.13.114,443,https://za.group,未核实,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致；IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+HK 香港,金融,银行,moomoo/Futu,moomoo.com,43.130.170.246,443,https://moomoo.com,是-建议HK 香港,是,锁区类型:地区出口/金融锁区；港澳台地区服务，出口地区需与账号/服务地区一致；IP为CDN/任cast动态解析结果，仅供参考
+HK 香港,科技/云/开发者/电商,科技公司,HKEX,hkex.com.hk,203.78.6.43;203.78.5.43,443,https://hkex.com.hk,未核实,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-finance 类目核查(2026-12-17), 精选主力域名;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录"
+TW 台湾,自媒体/社交,论坛/问答,PTT,ptt.cc,140.112.172.4;140.112.172.2;140.112.172.3;140.112.172.11;140.112.172.5;140.112.172.1,443,https://ptt.cc,是-建议TW 台湾,是,锁区类型:审查/封锁；CN敏感/锁区服务，须用对应地区出口；IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(ptt.cc)
+TW 台湾,科技/云/开发者/电商,科技公司,TSMC,tsmc.com,162.159.140.3;172.66.0.3,443,https://tsmc.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+TW 台湾,科技/云/开发者/电商,科技公司,MediaTek,mediatek.com,210.61.82.38,443,https://mediatek.com,否,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release direct-list(geosite:cn)收录(mediatek.com),CN直连"
+HK 香港,新闻/媒体,报纸/杂志,SCMP,scmp.com,104.18.204.43;104.18.205.43;2606:4700::6812:cd2b;2606:4700::6812:cc2b,443,https://scmp.com,是-建议HK 香港,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-media 类目核查(2026-12-17), 精选主力域名;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(scmp.com)"

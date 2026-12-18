@@ -1,0 +1,13 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+JP 日本,AI/科技,大模型/应用,Google,google.co.jp,172.253.62.94;2607:f8b0:4006:823::2003,443,https://google.co.jp,是-建议JP 日本,未核实,IP为CDN/任cast动态解析结果，仅供参考
+JP 日本,自媒体/社交,即时通讯,LINE,geosite:line,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+JP 日本,自媒体/社交,即时通讯,LINE,line-apps.com,10.233.124.212,443,https://line-apps.com,是-建议JP 日本,未核实,IP为CDN/任cast动态解析结果，仅供参考
+JP 日本,自媒体/社交,即时通讯,LINE,line.me,147.92.243.206,443,https://line.me,是-建议JP 日本,是,锁区类型:锁区；CN敏感/锁区服务，须用对应地区出口；IP为CDN/任cast动态解析结果，仅供参考
+JP 日本,科技/云/开发者/电商,硬件/消费电子,Nintendo,nintendo.com,3.218.0.127,443,https://nintendo.com,是-建议JP 日本,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(nintendo.com),按proxy-list依据定gfw_lock=是"
+JP 日本,科技/云/开发者/电商,硬件/消费电子,Sony,sony.com,44.218.59.236;52.6.127.76,443,https://sony.com,是-建议JP 日本,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(sony.com),按proxy-list依据定gfw_lock=是"
+JP 日本,科技/云/开发者/电商,科技公司,Yahoo Japan,yahoo.co.jp,124.83.190.252;182.22.23.124;182.22.23.252;124.83.187.124;118.151.252.252;124.83.187.252;118.151.252.124;124.83.190.124,443,https://yahoo.co.jp,是-建议JP 日本,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(yahoo.co.jp),按proxy-list依据定gfw_lock=是"
+JP 日本,科技/云/开发者/电商,电商/本地生活,Rakuten,rakuten.co.jp,133.237.182.225,443,https://rakuten.co.jp,是-建议JP 日本,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(rakuten.co.jp)
+JP 日本,科技/云/开发者/电商,科技公司,SoftBank,softbank.jp,20.89.86.42,443,https://softbank.jp,是-建议JP 日本,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(softbank.jp),按proxy-list依据定gfw_lock=是"
+JP 日本,新闻/媒体,电视/广播,NHK,nhk.or.jp,,443,https://nhk.or.jp,是-建议JP 日本,未核实,"解析失败: DoH无A/AAAA记录；来源依据: Loyalsoldier geosite category-media 类目核查(2026-12-17), 精选主力域名；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签补核2026-12-17:Loyalsoldier proxy-list收录(nhk.or.jp),按proxy-list依据定gfw_lock=是"
+JP 日本,金融/银行,交易所,Japan Exchange Group,jpx.co.jp,,443,https://jpx.co.jp,未核实,未核实,"解析失败: DoH无A/AAAA记录；来源依据: Loyalsoldier geosite category-finance 类目核查(2026-12-17), 精选主力域名；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录"
+JP 日本,金融/银行,央行,Bank of Japan,boj.or.jp,,443,https://boj.or.jp,是-建议JP 日本,未核实,"解析失败: DoH无A/AAAA记录；来源依据: Loyalsoldier geosite category-finance 类目核查(2026-12-17), 精选主力域名；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签补核2026-12-17:Loyalsoldier proxy-list收录(boj.or.jp),按proxy-list依据定gfw_lock=是"

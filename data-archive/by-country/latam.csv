@@ -1,0 +1,6 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+BR 巴西,金融/银行,银行,Nubank,nubank.com.br,13.33.252.102;13.33.252.36;13.33.252.52;13.33.252.63,443,https://nubank.com.br,未核实,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-finance 类目核查(2026-12-17), 精选主力域名;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录"
+AR 阿根廷,科技/云/开发者/电商,电商/本地生活,MercadoLibre,mercadolibre.com,3.33.182.45;15.197.170.90,443,https://mercadolibre.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+BR 巴西,科技/云/开发者/电商,电商/本地生活,iFood,ifood.com.br,99.84.118.115;99.84.118.24;99.84.118.99;99.84.118.50,443,https://ifood.com.br,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+MX 墨西哥,金融/银行,银行,Kavak,kavak.com,99.84.118.22;99.84.118.125;99.84.118.66;99.84.118.7,443,https://kavak.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+CO 哥伦比亚,科技/云/开发者/电商,电商/本地生活,Rappi,rappi.com,13.249.74.4;13.249.74.55;13.249.74.10;13.249.74.15,443,https://rappi.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录

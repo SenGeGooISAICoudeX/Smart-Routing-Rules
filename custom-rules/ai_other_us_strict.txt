@@ -1,0 +1,13 @@
+# 强制代理规则 - AI 服务扩展专组 -> 美国IP节点出口/落地（否则阻断）
+# 覆盖：Grok / Cursor / Perplexity 等其他 AI 服务（ChatGPT/Claude/Gemini 分别在 openai/anthropic/google 组）
+
+domain:grok.com
+domain:x.ai
+domain:meta.ai
+domain:llama.com
+domain:cursor.com
+domain:cursor.sh
+domain:apple-relay.cloudflare.com
+domain:apple-relay.fastly-edge.com
+domain:guzzoni.apple.com
+domain:smoot.apple.com

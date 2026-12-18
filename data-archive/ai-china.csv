@@ -1,0 +1,19 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+CN 中国,AI,大模型/应用,ChatGLM/智谱,chatglm.cn,23.251.117.21;98.96.224.72;98.98.70.11;2604:980:7007::10,443,https://chatglm.cn,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,DeepSeek Chat,chat.deepseek.com,3.173.21.63;2600:9000:2715:0:3d00:c8:4:9d02,443,https://chat.deepseek.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,DeepSeek 深度求索,deepseek.com,3.173.21.63;2600:9000:2715:0:3d00:c8:4:9d02,443,https://deepseek.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,Kimi/月之暗面,kimi.com,103.143.17.156,443,https://kimi.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,MiniMax,minimax.io,43.111.236.0;43.112.68.68;47.252.72.253;47.252.82.57;47.253.165.7;47.253.184.31;47.253.214.8;47.253.237.79;47.253.56.56;47.85.161.197;47.85.161.33;47.85.162.169;47.85.163.174;47.85.180.74;47.85.190.44;47.89.128.168;47.89.131.59;8.221.121.234,443,https://minimax.io,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,商汤日日新,sensenova.cn,180.184.249.192,443,https://sensenova.cn,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,文心一言/百度,yiyan.baidu.com,103.235.47.231,443,https://yiyan.baidu.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,智谱AI,zhipuai.cn,122.188.187.31;122.188.187.32;122.188.187.33;122.188.187.34;122.188.187.35;122.188.187.36;122.188.187.37;122.188.187.38,443,https://zhipuai.cn,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,智谱开放平台,bigmodel.cn,119.23.85.51,443,https://bigmodel.cn,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,月之暗面,moonshot.cn,103.143.17.156,443,https://moonshot.cn,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,海螺AI/MiniMax,hailuoai.com,8.130.84.6,443,https://hailuoai.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,百川智能,baichuan-ai.com,39.106.52.182,443,https://baichuan-ai.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,科大讯飞,iflytek.com,103.74.124.164,443,https://iflytek.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,讯飞星火,xinghuo.xfyun.cn,45.194.96.169,443,https://xinghuo.xfyun.cn,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,豆包/ByteDance,doubao.com,155.102.176.81;155.102.176.82;155.102.176.83;155.102.176.84;155.102.176.85;155.102.176.86;155.102.176.87;155.102.176.88,443,https://doubao.com,否,是-CN特别敏感,"TikTok对CN/HK锁区,含SIM/地区检测类限制,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+CN 中国,AI,大模型/应用,通义/阿里,qianwen.com,49.7.41.188;2408:400a:7c1:7801:41f1:b940:5ede:3671;2408:400a:7c1:7804:223b:dc02:324d:45c6;2408:400a:7c1:7805:90f0:d070:6bf1:d13c;2408:400a:7c1:7807:1850:a9cc:f7c9:3aa2,443,https://qianwen.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,通义千问/阿里,tongyi.aliyun.com,39.97.154.252;39.97.154.253;39.97.154.254;8.141.244.18;8.141.244.19;8.141.244.20,443,https://tongyi.aliyun.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,AI,大模型/应用,阶跃星辰,stepfun.com,14.103.65.207;14.103.65.215;14.103.71.76,443,https://stepfun.com,否,否,IP为CDN/任cast动态解析结果，仅供参考

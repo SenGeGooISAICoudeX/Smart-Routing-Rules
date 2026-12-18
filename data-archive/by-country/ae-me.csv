@@ -1,0 +1,12 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+AE 阿联酋（Telegram）,自媒体/社交,图文社交,T,t.me,149.154.167.99;2001:67c:4e8:f004::9,443,https://t.me,是-建议AE 阿联酋（Telegram）,未核实,IP为CDN/任cast动态解析结果，仅供参考
+AE 阿联酋（Telegram）,自媒体/社交,图文社交,Telegra,telegra.ph,149.154.164.13,443,https://telegra.ph,是-建议AE 阿联酋（Telegram）,未核实,IP为CDN/任cast动态解析结果，仅供参考
+AE 阿联酋（Telegram）,自媒体/社交,即时通讯,Telegram,geosite:telegram,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+AE 阿联酋（Telegram）,自媒体/社交,即时通讯,Telegram,telegram.org,149.154.167.99;2001:67c:4e8:f004::9,443,https://telegram.org,是-建议AE 阿联酋（Telegram）,未核实,IP为CDN/任cast动态解析结果，仅供参考
+AE 阿联酋,流媒体,音乐,Anghami,anghami.com,172.67.158.94;104.21.74.124,443,https://anghami.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+AE 阿联酋,科技/云/开发者/电商,电商/本地生活,Careem,careem.com,3.251.37.78,443,https://careem.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+AE 阿联酋,科技/云/开发者/电商,电商/本地生活,Talabat,talabat.com,104.16.232.240;104.16.233.240,443,https://talabat.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+IL 以色列,科技/云/开发者/电商,开发者/SaaS,Wix,wix.com,199.15.163.133,443,https://wix.com,是-建议IL 以色列,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(wix.com),按proxy-list依据定gfw_lock=是"
+IL 以色列,科技/云/开发者/电商,开发者/SaaS,Monday.com,monday.com,104.16.50.19;104.16.51.19;2606:4700::6810:3313;2606:4700::6810:3213,443,https://monday.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+SA 沙特阿拉伯,科技/云/开发者/电商,科技公司,Saudi Aramco,aramco.com,23.48.4.210;23.48.4.212;2600:1404:1200:1a::17c4:4d4;2600:1404:1200:1a::17c4:4d7,443,https://aramco.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+QA 卡塔尔,新闻/媒体,电视/广播,Al Jazeera,aljazeera.com,13.185.211.233;3.12.101.129;13.185.239.85,443,https://aljazeera.com,是-建议QA 卡塔尔,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-media 类目核查(2026-12-17), 精选主力域名;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(aljazeera.com)"

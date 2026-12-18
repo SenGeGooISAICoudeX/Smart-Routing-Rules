@@ -1,0 +1,17 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+SG 新加坡,AI/科技,大模型/应用,Google,google.com.sg,142.251.210.131;2607:f8b0:4009:815::2003,443,https://google.com.sg,是-建议SG 新加坡,未核实,IP为CDN/任cast动态解析结果，仅供参考
+SG 新加坡,银行,银行,DBS,dbs.com,103.7.8.138;110.4.47.190,443,https://dbs.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+SG 新加坡,银行,银行,DBS,dbs.com.sg,103.7.8.138;110.4.47.190,443,https://dbs.com.sg,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+SG 新加坡,银行,银行,OCBC,ocbc.com,203.116.27.28;203.126.194.28,443,https://ocbc.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+SG 新加坡,金融/银行,银行,Bybit,bybit.com,18.160.143.106;18.160.143.81;18.160.143.82;18.160.143.93,443,https://bybit.com,是-建议SG 新加坡,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-finance 类目核查(2026-12-17), 精选主力域名"
+SG 新加坡,金融/银行,银行,OKX,okx.com,13.159.80.226;3.114.240.110;54.64.231.214,443,https://okx.com,是-建议SG 新加坡,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-finance 类目核查(2026-12-17), 精选主力域名"
+MY 马来西亚,科技/云/开发者/电商,科技公司,Maybank,maybank.com,45.60.126.208,443,https://maybank.com,未核实,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-finance 类目核查(2026-12-17), 精选主力域名;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录"
+SG 新加坡,科技/云/开发者/电商,电商/本地生活,Grab,grab.com,99.84.234.65;99.84.234.49;99.84.234.22;99.84.234.54,443,https://grab.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+SG 新加坡,科技/云/开发者/电商,科技公司,Sea Group,sea.com,103.115.76.42,443,https://sea.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+SG 新加坡,科技/云/开发者/电商,电商/本地生活,Shopee,shopee.sg,147.136.172.151,443,https://shopee.sg,是-建议SG 新加坡,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(shopee.sg),按proxy-list依据定gfw_lock=是"
+SG 新加坡,科技/云/开发者/电商,电商/本地生活,Lazada,lazada.sg,47.246.167.130;47.246.165.72;47.246.167.129;47.246.167.114;47.246.165.115;47.246.165.182;47.246.165.39;47.246.167.10,443,https://lazada.sg,否,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release direct-list(geosite:cn)收录(lazada.sg),CN直连"
+ID 印度尼西亚,科技/云/开发者/电商,电商/本地生活,Tokopedia,tokopedia.com,47.74.244.18,443,https://tokopedia.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+TH 泰国,科技/云/开发者/电商,科技公司,LINE MAN Wongnai,wongnai.com,13.249.74.92;13.249.74.106;13.249.74.112;13.249.74.126,443,https://wongnai.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+VN 越南,科技/云/开发者/电商,科技公司,VNG,vng.com.vn,103.7.174.5,443,https://vng.com.vn,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+SG 新加坡,新闻/媒体,报纸/杂志,Straits Times,straitstimes.com,3.169.252.114;3.169.252.7;3.169.252.79;3.169.252.104,443,https://straitstimes.com,是-建议SG 新加坡,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-media 类目核查(2026-12-17), 精选主力域名;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(straitstimes.com)"
+SG 新加坡,金融/银行,交易所,SGX,sgx.com,23.192.229.164;23.192.229.170,443,https://sgx.com,未核实,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-finance 类目核查(2026-12-17), 精选主力域名;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录"

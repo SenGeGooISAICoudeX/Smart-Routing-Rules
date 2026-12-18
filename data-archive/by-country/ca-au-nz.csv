@@ -1,0 +1,8 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+CA 加拿大,金融/银行,银行,TD Bank,td.com,23.194.127.173;23.194.127.167,443,https://td.com,未核实,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-finance 类目核查(2026-12-17), 精选主力域名;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录"
+AU 澳大利亚,金融/银行,银行,CommBank,commbank.com.au,172.66.1.168;162.159.141.172,443,https://commbank.com.au,未核实,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-finance 类目核查(2026-12-17), 精选主力域名;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录"
+AU 澳大利亚,科技/云/开发者/电商,开发者/SaaS,Atlassian,atlassian.com,65.8.180.117;65.8.180.126;65.8.180.32;65.8.180.100,443,https://atlassian.com,是-建议AU 澳大利亚,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(atlassian.com),按proxy-list依据定gfw_lock=是"
+AU 澳大利亚,科技/云/开发者/电商,开发者/SaaS,Canva,canva.com,104.16.103.112;104.16.102.112;2606:4700::6810:6670;2606:4700::6810:6770,443,https://canva.com,是-建议AU 澳大利亚,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(canva.com)
+NZ 新西兰,科技/云/开发者/电商,开发者/SaaS,Xero,xero.com,13.249.74.40;13.249.74.76;13.249.74.28;13.249.74.100,443,https://xero.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+AU 澳大利亚,新闻/媒体,电视/广播,ABC Australia,abc.net.au,23.204.200.121,443,https://abc.net.au,是-建议AU 澳大利亚,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-media 类目核查(2026-12-17), 精选主力域名;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(abc.net.au)"
+CA 加拿大,新闻/媒体,电视/广播,CBC,cbc.ca,104.68.234.54,443,https://cbc.ca,是-建议CA 加拿大,未核实,"IP为CDN/任cast动态解析结果，仅供参考；来源依据: Loyalsoldier geosite category-media 类目核查(2026-12-17), 精选主力域名;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(cbc.ca)"

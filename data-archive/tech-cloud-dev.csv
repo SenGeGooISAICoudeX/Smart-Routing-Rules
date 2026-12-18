@@ -1,0 +1,123 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+CH 瑞士/DE 德国,云/科技/GeoIP,云服务,Proton,proton.me,185.70.42.45,443,https://proton.me,是-建议CH 瑞士/DE 德国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+CH 瑞士/DE 德国,云/科技/GeoIP,云服务,Proton,protonmail.com,185.70.42.12,443,https://protonmail.com,是-建议CH 瑞士/DE 德国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(protonmail.com),按proxy-list依据定gfw_lock=是"
+CH 瑞士/DE 德国,云/科技/GeoIP,科技公司,Tuta,tuta.com,185.205.69.12;2a10:e000:1::12,443,https://tuta.com,是-建议CH 瑞士/DE 德国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(tuta.com),按proxy-list依据定gfw_lock=是"
+CH 瑞士/DE 德国,云/科技/GeoIP,科技公司,Tuta,tutanota.com,185.205.69.12;2a10:e000:1::12,443,https://tutanota.com,是-建议CH 瑞士/DE 德国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(tutanota.com),按proxy-list依据定gfw_lock=是"
+US 美国,云/科技/GeoIP,云服务,Cloudflare,cloudflare.com,104.16.132.229;104.16.133.229;2606:4700::6810:84e5;2606:4700::6810:85e5,443,https://cloudflare.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(cloudflare.com),按proxy-list依据定gfw_lock=是"
+US 美国,云/科技/GeoIP,云服务,Cloudflare,geosite:cloudflare,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+US 美国,云/科技/GeoIP,科技公司,NVIDIA,geforce.com,34.194.97.138,443,https://geforce.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(geforce.com),按proxy-list依据定gfw_lock=是"
+US 美国,云/科技/GeoIP,科技公司,NVIDIA,geosite:nvidia,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+US 美国,云/科技/GeoIP,科技公司,NVIDIA,nvidia.com,34.194.97.138,443,https://nvidia.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(nvidia.com),按proxy-list依据定gfw_lock=是"
+US 美国,云/科技/GeoIP,科技公司,Pages,pages.dev,104.18.20.135;104.18.21.135;2606:4700::6812:1487;2606:4700::6812:1587,443,https://pages.dev,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(pages.dev),按proxy-list依据定gfw_lock=是"
+US 美国,云/科技/GeoIP,科技公司,Workers,workers.dev,104.18.12.15;104.18.13.15;2606:4700::6812:c0f;2606:4700::6812:d0f,443,https://workers.dev,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,云/科技/GeoIP,科技公司,geolocation-!cn,geosite:geolocation-!cn,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+US 美国,云/科技/GeoIP,科技公司,hk,geoip:hk,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+US 美国,云/科技/GeoIP,科技公司,jp,geoip:jp,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+US 美国,云/科技/GeoIP,科技公司,sg,geoip:sg,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+CN 中国,科技/云/开发者/电商,科技公司,58同城,58.com,42.187.161.231;43.144.202.142;2402:4e00:1208:2100:0:9d0b:4476:cb8a,443,https://58.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,ByteDance,bytedance.com,122.14.229.102;122.14.229.7,443,https://bytedance.com,否,是-CN特别敏感,"TikTok对CN/HK锁区,含SIM/地区检测类限制,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+CN 中国,科技/云/开发者/电商,科技公司,CSDN,csdn.net,124.70.25.132,443,https://csdn.net,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,Gitee,gitee.com,180.76.198.225;180.76.198.77;180.76.199.13,443,https://gitee.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,Trip.com,trip.com,43.107.189.231;43.107.192.234,443,https://trip.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,京东,jd.com,106.39.171.134;111.13.149.108;211.144.24.218;211.144.27.126,443,https://jd.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,华为,huawei.com,121.37.49.12;2407:c080:17ef:ffff::7274:d206,443,https://huawei.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,云服务,华为云,huaweicloud.com,119.3.120.194,443,https://huaweicloud.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,大众点评,dianping.com,202.90.108.5;2405:1480:1000:3::3,443,https://dianping.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,天猫,tmall.com,59.82.120.115;59.82.133.133;59.82.133.135;59.82.133.159;59.82.43.82;59.82.44.30;59.82.44.45;59.82.44.54;2401:b180:7003::101;2401:b180:7003::27f;2401:b180:7003::2bf;2401:b180:7003::2d3;2408:4001:f00::1fb;2408:4001:f00::28f;2408:4001:f10::5c;2408:4001:f10::e2,443,https://tmall.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,小米,xiaomi.com,124.251.34.141;39.101.90.126,443,https://xiaomi.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,小米商城,mi.com,43.98.171.210;47.236.122.116;47.236.97.63;47.237.204.32,443,https://mi.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,开源中国,oschina.net,180.76.198.147,443,https://oschina.net,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,拼多多,pinduoduo.com,124.156.123.148,443,https://pinduoduo.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,掘金,juejin.cn,155.102.176.81;155.102.176.82;155.102.176.83;155.102.176.84;155.102.176.85;155.102.176.86;155.102.176.87;155.102.176.88,443,https://juejin.cn,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,搜狐,sohu.com,109.244.23.96;110.43.83.35;116.130.217.3;211.100.53.32;39.156.83.199;61.135.164.50,443,https://sohu.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,携程,ctrip.com,8.153.170.107;8.153.91.124,443,https://ctrip.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,新浪,sina.com.cn,36.51.254.91,443,https://sina.com.cn,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,淘宝,taobao.com,59.82.121.163;59.82.122.130;59.82.122.140;59.82.122.165;59.82.43.234;59.82.43.238;59.82.43.239;59.82.44.240;2401:b180:7003::25;2401:b180:7003::6b;2401:b180:7003::aa;2401:b180:7003::ed;2408:4001:f00::3c;2408:4001:f00::87;2408:4001:f10::5e;2408:4001:f10::6f,443,https://taobao.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,滴滴,didiglobal.com,117.51.1.4;117.51.1.5,443,https://didiglobal.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,火山引擎,volcengine.com,122.14.236.24;122.14.236.25,443,https://volcengine.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,百度,baidu.com,110.242.74.102;111.63.65.103;111.63.65.247;124.237.177.164,443,https://baidu.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,网易,netease.com,115.236.118.54,443,https://netease.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,网易163,163.com,59.111.160.244,443,https://163.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,美团,meituan.com,43.132.29.159,443,https://meituan.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,联想,lenovo.com,23.60.47.56,443,https://lenovo.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,腾讯,tencent.com,43.137.211.13,443,https://tencent.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,云服务,腾讯云,cloud.tencent.com,43.152.183.75;240d:c010:c8:3::215;240d:c010:cc:2::58,443,https://cloud.tencent.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,云服务,阿里云,aliyun.com,106.11.172.9;106.11.248.146;106.11.253.83;140.205.162.2;140.205.162.5;140.205.60.46;2401:b180:1:60::5;2401:b180:1:60::6,443,https://aliyun.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+CN 中国,科技/云/开发者/电商,科技公司,阿里巴巴,alibaba.com,47.246.131.198;47.246.136.253;47.246.136.52;47.246.137.105,443,https://alibaba.com,否,否,IP为CDN/任cast动态解析结果，仅供参考
+DE 德国,科技/云/开发者/电商,科技公司,SAP,sap.com,130.214.229.163,443,https://sap.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+JP 日本,科技/云/开发者/电商,硬件/消费电子,Nintendo,nintendo.com,3.218.0.127,443,https://nintendo.com,是-建议JP 日本,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(nintendo.com),按proxy-list依据定gfw_lock=是"
+JP 日本,科技/云/开发者/电商,硬件/消费电子,Sony,sony.com,44.218.59.236;52.6.127.76,443,https://sony.com,是-建议JP 日本,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(sony.com),按proxy-list依据定gfw_lock=是"
+KR 韩国,科技/云/开发者/电商,科技公司,LG,lg.com,13.248.146.151;76.223.18.25,443,https://lg.com,是-建议KR 韩国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(lg.com),按proxy-list依据定gfw_lock=是"
+KR 韩国,科技/云/开发者/电商,硬件/消费电子,Samsung,samsung.com,211.45.27.231,443,https://samsung.com,是-建议KR 韩国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(samsung.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,AMD,amd.com,23.199.0.116,443,https://amd.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(amd.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,云服务,AWS,aws.amazon.com,3.167.192.10;3.167.192.114;3.167.192.33;3.167.192.46;2600:9000:21da:2400:1c:a813:8500:93a1;2600:9000:21da:4400:1c:a813:8500:93a1;2600:9000:21da:4800:1c:a813:8500:93a1;2600:9000:21da:6a00:1c:a813:8500:93a1;2600:9000:21da:8400:1c:a813:8500:93a1;2600:9000:21da:c00:1c:a813:8500:93a1;2600:9000:21da:e200:1c:a813:8500:93a1;2600:9000:21da:fc00:1c:a813:8500:93a1,443,https://aws.amazon.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(amazon.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Adobe,adobe.com,23.210.73.237;23.210.73.50;2600:1402:b800:17::1731:5c6;2600:1402:b800:17::1731:5c8,443,https://adobe.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(adobe.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Airbnb,airbnb.com,166.117.189.176;166.117.27.62,443,https://airbnb.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(airbnb.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Amazon,amazon.com,98.82.161.185;98.87.170.71;98.87.170.74,443,https://amazon.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(amazon.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Apple,apple.com,17.253.144.10;2620:149:af0::10,443,https://apple.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(apple.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Best Buy,bestbuy.com,23.34.124.249,443,https://bestbuy.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(bestbuy.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,电商/本地生活,Booking.com,booking.com,13.32.115.100;13.32.115.124;13.32.115.21;13.32.115.79,443,https://booking.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(booking.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Cisco,cisco.com,72.163.4.185;2001:420:1101:1::185,443,https://cisco.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(cisco.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Dell,dell.com,143.166.136.12;143.166.30.172,443,https://dell.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(dell.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,DigitalOcean,digitalocean.com,104.19.173.68;104.19.174.68;2606:4700::6813:ad44;2606:4700::6813:ae44,443,https://digitalocean.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(digitalocean.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Docker,docker.com,23.185.0.4;2620:12a:8000::4;2620:12a:8001::4,443,https://docker.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,科技/云/开发者/电商,科技公司,Etsy,etsy.com,151.101.1.224;151.101.129.224;151.101.193.224;151.101.65.224,443,https://etsy.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,科技/云/开发者/电商,开发者/SaaS,GitLab,gitlab.com,172.65.251.78;2606:4700:90:0:f22e:fbec:5bed:a9b9,443,https://gitlab.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(gitlab.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,HP,hp.com,13.227.47.22;13.227.47.47;13.227.47.6;13.227.47.69,443,https://hp.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(hp.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,IBM,ibm.com,69.192.40.87;2600:1408:ec00:986::3831;2600:1408:ec00:9a1::3831,443,https://ibm.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(ibm.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Intel,intel.com,13.91.95.74,443,https://intel.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(intel.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Lyft,lyft.com,3.171.117.118;3.171.117.4;3.171.117.57;3.171.117.70,443,https://lyft.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,科技/云/开发者/电商,科技公司,Meta,meta.com,57.144.198.141;2a03:2880:f012:100:face:b00c:0:2,443,https://meta.com,是-建议US 美国,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,科技/云/开发者/电商,科技公司,Netlify,netlify.com,15.197.167.90;3.33.186.135;2600:1f1c:446:4900::1f5;2600:1f1c:446:4900::1f6,443,https://netlify.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(netlify.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Oracle,oracle.com,138.1.33.162,443,https://oracle.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(oracle.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,PyPI,pypi.org,151.101.0.223;151.101.128.223;151.101.192.223;151.101.64.223;2a04:4e42:200::223;2a04:4e42:400::223;2a04:4e42:600::223;2a04:4e42::223,443,https://pypi.org,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(pypi.org),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Salesforce,salesforce.com,104.109.10.129;104.109.11.129;184.25.179.132;184.31.10.133;184.31.3.130;23.1.106.133;23.1.35.132;23.1.99.130,443,https://salesforce.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(salesforce.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,电商/本地生活,Shopify,shopify.com,23.227.38.33,443,https://shopify.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(shopify.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,SpaceX,spacex.com,104.18.26.217;104.18.27.217;2606:4700::6812:1ad9;2606:4700::6812:1bd9,443,https://spacex.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,科技/云/开发者/电商,科技公司,Stack Overflow,stackoverflow.com,198.252.206.1,443,https://stackoverflow.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(stackoverflow.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Target,target.com,151.101.130.187;151.101.194.187;151.101.2.187;151.101.66.187,443,https://target.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(target.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Tesla,tesla.com,2.18.48.207;2.18.49.207;2.18.50.207;2.18.51.207;2.18.52.207;2.18.53.207;2.18.54.207;2.18.55.207;23.40.100.207;23.7.244.207,443,https://tesla.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(tesla.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Uber,uber.com,104.36.194.73,443,https://uber.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(uber.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,VMware,vmware.com,50.112.202.115;52.13.171.212;54.68.22.26,443,https://vmware.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(vmware.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Vercel,vercel.com,64.239.109.129;64.239.109.193,443,https://vercel.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(vercel.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,Walmart,walmart.com,23.217.126.29,443,https://walmart.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(walmart.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,eBay,ebay.com,23.11.207.231;23.11.207.242,443,https://ebay.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(ebay.com),按proxy-list依据定gfw_lock=是"
+US 美国,科技/云/开发者/电商,科技公司,npm,npmjs.com,104.17.134.117;104.17.135.117;2606:4700::6811:8675;2606:4700::6811:8775,443,https://npmjs.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(npmjs.com),按proxy-list依据定gfw_lock=是"
+DE 德国,AI/科技,大模型/应用,DeepL,deepl.com,172.64.151.134;104.18.36.122;2a06:98c1:3108::ac40:9786;2a06:98c1:3105::6812:247a,443,https://deepl.com,是-建议DE 德国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(deepl.com),按proxy-list依据定gfw_lock=是"
+DE 德国,科技/云/开发者/电商,科技公司,Siemens,siemens.com,75.2.13.220;166.117.224.112;2600:9000:a41e:fa3b:cd8e:9f47:e0b9:d35f;2600:9000:a71a:44b8:fcde:6f02:8c9b:5ec2,443,https://siemens.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+NL 荷兰,科技/云/开发者/电商,科技公司,ASML,asml.com,64.239.109.1,443,https://asml.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+GB 英国,科技/云/开发者/电商,科技公司,Arm,arm.com,217.140.110.36,443,https://arm.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+JP 日本,科技/云/开发者/电商,科技公司,Yahoo Japan,yahoo.co.jp,124.83.190.252;182.22.23.124;182.22.23.252;124.83.187.124;118.151.252.252;124.83.187.252;118.151.252.124;124.83.190.124,443,https://yahoo.co.jp,是-建议JP 日本,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(yahoo.co.jp),按proxy-list依据定gfw_lock=是"
+JP 日本,科技/云/开发者/电商,电商/本地生活,Rakuten,rakuten.co.jp,133.237.182.225,443,https://rakuten.co.jp,是-建议JP 日本,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(rakuten.co.jp)
+JP 日本,科技/云/开发者/电商,科技公司,SoftBank,softbank.jp,20.89.86.42,443,https://softbank.jp,是-建议JP 日本,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(softbank.jp),按proxy-list依据定gfw_lock=是"
+KR 韩国,科技/云/开发者/电商,科技公司,Naver,naver.com,223.130.200.236;223.130.200.219;223.130.192.247;223.130.192.248,443,https://naver.com,是-建议KR 韩国,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(naver.com)
+KR 韩国,科技/云/开发者/电商,电商/本地生活,Coupang,coupang.com,54.239.180.19;54.239.180.80;54.239.180.116;54.239.180.82,443,https://coupang.com,是-建议KR 韩国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(coupang.com),按proxy-list依据定gfw_lock=是"
+SG 新加坡,科技/云/开发者/电商,电商/本地生活,Grab,grab.com,99.84.234.65;99.84.234.49;99.84.234.22;99.84.234.54,443,https://grab.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+SG 新加坡,科技/云/开发者/电商,科技公司,Sea Group,sea.com,103.115.76.42,443,https://sea.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+SG 新加坡,科技/云/开发者/电商,电商/本地生活,Shopee,shopee.sg,147.136.172.151,443,https://shopee.sg,是-建议SG 新加坡,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(shopee.sg),按proxy-list依据定gfw_lock=是"
+SG 新加坡,科技/云/开发者/电商,电商/本地生活,Lazada,lazada.sg,47.246.167.130;47.246.165.72;47.246.167.129;47.246.167.114;47.246.165.115;47.246.165.182;47.246.165.39;47.246.167.10,443,https://lazada.sg,否,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release direct-list(geosite:cn)收录(lazada.sg),CN直连"
+ID 印度尼西亚,科技/云/开发者/电商,电商/本地生活,Tokopedia,tokopedia.com,47.74.244.18,443,https://tokopedia.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+TH 泰国,科技/云/开发者/电商,科技公司,LINE MAN Wongnai,wongnai.com,13.249.74.92;13.249.74.106;13.249.74.112;13.249.74.126,443,https://wongnai.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+VN 越南,科技/云/开发者/电商,科技公司,VNG,vng.com.vn,103.7.174.5,443,https://vng.com.vn,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+IN 印度,科技/云/开发者/电商,电商/本地生活,Flipkart,flipkart.com,103.243.33.77,443,https://flipkart.com,是-建议IN 印度,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(flipkart.com)
+IN 印度,科技/云/开发者/电商,开发者/SaaS,Zoho,zoho.com,136.143.186.150,443,https://zoho.com,是-建议IN 印度,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(zoho.com),按proxy-list依据定gfw_lock=是"
+IN 印度,科技/云/开发者/电商,开发者/SaaS,Freshworks,freshworks.com,13.226.238.58;13.226.238.85;13.226.238.81;13.226.238.102,443,https://freshworks.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+IN 印度,科技/云/开发者/电商,科技公司,Infosys,infosys.com,35.71.178.178,443,https://infosys.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+IN 印度,科技/云/开发者/电商,科技公司,TCS,tcs.com,4.247.162.6,443,https://tcs.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+AE 阿联酋,科技/云/开发者/电商,电商/本地生活,Careem,careem.com,3.251.37.78,443,https://careem.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+AE 阿联酋,科技/云/开发者/电商,电商/本地生活,Talabat,talabat.com,104.16.232.240;104.16.233.240,443,https://talabat.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+IL 以色列,科技/云/开发者/电商,开发者/SaaS,Wix,wix.com,199.15.163.133,443,https://wix.com,是-建议IL 以色列,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(wix.com),按proxy-list依据定gfw_lock=是"
+IL 以色列,科技/云/开发者/电商,开发者/SaaS,Monday.com,monday.com,104.16.50.19;104.16.51.19;2606:4700::6810:3313;2606:4700::6810:3213,443,https://monday.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+SA 沙特阿拉伯,科技/云/开发者/电商,科技公司,Saudi Aramco,aramco.com,23.48.4.210;23.48.4.212;2600:1404:1200:1a::17c4:4d4;2600:1404:1200:1a::17c4:4d7,443,https://aramco.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+AU 澳大利亚,科技/云/开发者/电商,开发者/SaaS,Atlassian,atlassian.com,65.8.180.117;65.8.180.126;65.8.180.32;65.8.180.100,443,https://atlassian.com,是-建议AU 澳大利亚,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(atlassian.com),按proxy-list依据定gfw_lock=是"
+AU 澳大利亚,科技/云/开发者/电商,开发者/SaaS,Canva,canva.com,104.16.103.112;104.16.102.112;2606:4700::6810:6670;2606:4700::6810:6770,443,https://canva.com,是-建议AU 澳大利亚,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(canva.com)
+NZ 新西兰,科技/云/开发者/电商,开发者/SaaS,Xero,xero.com,13.249.74.40;13.249.74.76;13.249.74.28;13.249.74.100,443,https://xero.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+AR 阿根廷,科技/云/开发者/电商,电商/本地生活,MercadoLibre,mercadolibre.com,3.33.182.45;15.197.170.90,443,https://mercadolibre.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+BR 巴西,科技/云/开发者/电商,电商/本地生活,iFood,ifood.com.br,99.84.118.115;99.84.118.24;99.84.118.99;99.84.118.50,443,https://ifood.com.br,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+MX 墨西哥,金融/银行,银行,Kavak,kavak.com,99.84.118.22;99.84.118.125;99.84.118.66;99.84.118.7,443,https://kavak.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+CO 哥伦比亚,科技/云/开发者/电商,电商/本地生活,Rappi,rappi.com,13.249.74.4;13.249.74.55;13.249.74.10;13.249.74.15,443,https://rappi.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+TW 台湾,科技/云/开发者/电商,科技公司,TSMC,tsmc.com,162.159.140.3;172.66.0.3,443,https://tsmc.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+TW 台湾,科技/云/开发者/电商,科技公司,MediaTek,mediatek.com,210.61.82.38,443,https://mediatek.com,否,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release direct-list(geosite:cn)收录(mediatek.com),CN直连"
+ZA 南非,科技/云/开发者/电商,科技公司,Naspers,naspers.com,52.17.142.199,443,https://naspers.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+RU 俄罗斯,科技/云/开发者/电商,科技公司,Yandex,yandex.com,77.88.44.55;77.88.55.88;5.255.255.77;2a02:6b8:a::a,443,https://yandex.com,是-建议RU 俄罗斯,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(yandex.com),按proxy-list依据定gfw_lock=是"
+TR 土耳其,科技/云/开发者/电商,电商/本地生活,Trendyol,trendyol.com,104.16.150.136;104.16.151.136,443,https://trendyol.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录

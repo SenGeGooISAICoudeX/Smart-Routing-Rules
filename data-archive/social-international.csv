@@ -1,0 +1,60 @@
+country,industry,subcategory,brand_company,domain,ip,port,website,gfw_lock,cn_lock,other
+AE 阿联酋（Telegram）,自媒体/社交,图文社交,T,t.me,149.154.167.99;2001:67c:4e8:f004::9,443,https://t.me,是-建议AE 阿联酋（Telegram）,未核实,IP为CDN/任cast动态解析结果，仅供参考
+AE 阿联酋（Telegram）,自媒体/社交,图文社交,Telegra,telegra.ph,149.154.164.13,443,https://telegra.ph,是-建议AE 阿联酋（Telegram）,未核实,IP为CDN/任cast动态解析结果，仅供参考
+AE 阿联酋（Telegram）,自媒体/社交,即时通讯,Telegram,geosite:telegram,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+AE 阿联酋（Telegram）,自媒体/社交,即时通讯,Telegram,telegram.org,149.154.167.99;2001:67c:4e8:f004::9,443,https://telegram.org,是-建议AE 阿联酋（Telegram）,未核实,IP为CDN/任cast动态解析结果，仅供参考
+JP 日本,自媒体/社交,即时通讯,LINE,geosite:line,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+JP 日本,自媒体/社交,即时通讯,LINE,line-apps.com,10.233.124.212,443,https://line-apps.com,是-建议JP 日本,未核实,IP为CDN/任cast动态解析结果，仅供参考
+JP 日本,自媒体/社交,即时通讯,LINE,line.me,147.92.243.206,443,https://line.me,是-建议JP 日本,是,锁区类型:锁区；CN敏感/锁区服务，须用对应地区出口；IP为CDN/任cast动态解析结果，仅供参考
+KR 韩国,自媒体/社交,即时通讯,Kakao,geosite:kakao,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+KR 韩国,自媒体/社交,即时通讯,Kakao,kakao.com,121.53.93.60;211.242.11.41;211.249.251.46,443,https://kakao.com,是-建议KR 韩国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+KR 韩国,自媒体/社交,即时通讯,Kakao,kakaocdn.net,,443,https://kakaocdn.net,是-建议KR 韩国,未核实,"解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签补核2026-12-17:Loyalsoldier proxy-list收录(kakaocdn.net),按proxy-list依据定gfw_lock=是"
+US 美国,自媒体/社交,图文社交,12,,91.108.12.0/22,443,,未核实,未核实,IP段条目
+US 美国,自媒体/社交,图文社交,151,,185.76.151.0/24,443,,未核实,未核实,IP段条目
+US 美国,自媒体/社交,图文社交,16,,91.108.16.0/22,443,,未核实,未核实,IP段条目
+US 美国,自媒体/社交,图文社交,160,,149.154.160.0/20,443,,未核实,未核实,IP段条目
+US 美国,自媒体/社交,图文社交,20,,91.108.20.0/22,443,,未核实,未核实,IP段条目
+US 美国,自媒体/社交,图文社交,4,,91.108.4.0/22,443,,未核实,未核实,IP段条目
+US 美国,自媒体/社交,图文社交,56,,91.108.56.0/22,443,,未核实,未核实,IP段条目
+US 美国,自媒体/社交,图文社交,8,,91.108.8.0/22,443,,未核实,未核实,IP段条目
+US 美国,自媒体/社交,即时通讯,Discord,discord.com,162.159.128.233;162.159.135.232;162.159.136.232;162.159.137.232;162.159.138.232,443,https://discord.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,即时通讯,Discord,discord.gg,162.159.130.234;162.159.133.234;162.159.134.234;162.159.135.234;162.159.136.234,443,https://discord.gg,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,即时通讯,Discord,discordapp.com,162.159.129.233;162.159.130.233;162.159.133.233;162.159.134.233;162.159.135.233,443,https://discordapp.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,即时通讯,Discord,geosite:discord,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+US 美国,自媒体/社交,图文社交,Fb,fb.com,57.144.252.1;2a03:2880:f37e:1:face:b00c:0:25de,443,https://fb.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,图文社交,Meta,fbcdn.net,57.144.104.1;2a03:2880:f12c:183:face:b00c:0:25de,443,https://fbcdn.net,是-建议US 美国,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,自媒体/社交,图文社交,Meta/Facebook,facebook.com,57.144.252.1;2a03:2880:f12c:183:face:b00c:0:25de,443,https://facebook.com,是-建议US 美国,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,自媒体/社交,图文社交,Meta/Facebook,geosite:facebook,,443,,未核实,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；类目条目,无单一域名/IP"
+US 美国,自媒体/社交,图文社交,Meta/Messenger,messenger.com,57.145.20.141;2a03:2880:f362:8d:face:b00c:0:2,443,https://messenger.com,是-建议US 美国,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,自媒体/社交,即时通讯,Meta/WhatsApp,geosite:whatsapp,,443,,未核实,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；类目条目,无单一域名/IP"
+US 美国,自媒体/社交,即时通讯,Meta/WhatsApp,whatsapp.com,57.144.199.32;2a03:2880:f356:120:face:b00c:0:167,443,https://whatsapp.com,是-建议US 美国,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,自媒体/社交,即时通讯,Meta/WhatsApp,whatsapp.net,57.144.221.32;2a03:2880:f32b:122:face:b00c:0:167,443,https://whatsapp.net,是-建议US 美国,是-CN特别敏感,"Meta系对CN严格锁区,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国,自媒体/社交,图文社交,Redd,redd.it,151.101.1.140;151.101.129.140;151.101.193.140;151.101.65.140;2a04:4e42:200::396;2a04:4e42:400::396;2a04:4e42:600::396;2a04:4e42::396,443,https://redd.it,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,论坛/问答,Reddit,geosite:reddit,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+US 美国,自媒体/社交,论坛/问答,Reddit,reddit.com,151.101.1.140;151.101.129.140;151.101.193.140;151.101.65.140;2a04:4e42:200::396;2a04:4e42:400::396;2a04:4e42:600::396;2a04:4e42::396,443,https://reddit.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,论坛/问答,Reddit,redditmedia.com,151.101.1.140;151.101.129.140;151.101.193.140;151.101.65.140;2a04:4e42:200::396;2a04:4e42:400::396;2a04:4e42:600::396;2a04:4e42::396,443,https://redditmedia.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,图文社交,Sc-cdn,sc-cdn.net,,443,https://sc-cdn.net,是-建议US 美国,未核实,"解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签补核2026-12-17:Loyalsoldier proxy-list收录(sc-cdn.net),按proxy-list依据定gfw_lock=是"
+US 美国,自媒体/社交,图文社交,Snap/Snapchat,snapchat.com,34.149.46.130,443,https://snapchat.com,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(snapchat.com),按proxy-list依据定gfw_lock=是"
+US 美国,自媒体/社交,图文社交,Snap/Snapchat,snapkit.com,216.239.32.21;216.239.34.21;216.239.36.21;216.239.38.21;2001:4860:4802:32::15;2001:4860:4802:34::15;2001:4860:4802:36::15;2001:4860:4802:38::15,443,https://snapkit.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+US 美国,自媒体/社交,图文社交,T,t.co,162.159.140.229,443,https://t.co,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,图文社交,X,geosite:twitter,,443,,未核实,未核实,"类目条目,无单一域名/IP"
+US 美国,自媒体/社交,图文社交,X,twimg.com,,443,https://twimg.com,是-建议US 美国,未核实,解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次)
+US 美国,自媒体/社交,图文社交,X,twitter.com,172.66.0.227,443,https://twitter.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,图文社交,X,x.com,172.66.0.227,443,https://x.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国（ByteDance 国际版）,自媒体/社交,短视频/视频,ByteDance/TikTok,byteoversea.com,,443,https://byteoversea.com,未核实,是-CN特别敏感,"TikTok对CN/HK锁区,含SIM/地区检测类限制,需美区等干净出口；解析失败: DoH无A/AAAA记录；解析:无A/AAAA记录或解析失败(2026-12-17批次);标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录"
+US 美国（ByteDance 国际版）,自媒体/社交,短视频/视频,TikTok,geosite:tiktok,,443,,未核实,是-CN特别敏感,"TikTok对CN/HK锁区,含SIM/地区检测类限制,需美区等干净出口；类目条目,无单一域名/IP"
+US 美国（ByteDance 国际版）,自媒体/社交,短视频/视频,TikTok,musical.ly,127.0.0.1,443,https://musical.ly,是-建议US 美国（ByteDance 国际版）,是-CN特别敏感,"TikTok对CN/HK锁区,含SIM/地区检测类限制,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(musical.ly),按proxy-list依据定gfw_lock=是"
+US 美国（ByteDance 国际版）,自媒体/社交,短视频/视频,TikTok,tiktok.com,23.50.115.196;23.50.115.197;23.50.115.203;23.50.115.212;23.50.115.219,443,https://tiktok.com,是-建议US 美国（ByteDance 国际版）,是-CN特别敏感,"TikTok对CN/HK锁区,含SIM/地区检测类限制,需美区等干净出口；锁区类型:出口限制：中国大陆IP不可用；CN敏感/锁区服务，须用对应地区出口；IP为CDN/任cast动态解析结果，仅供参考"
+US 美国（ByteDance 国际版）,自媒体/社交,短视频/视频,TikTok,tiktokv.com,23.206.121.133;23.206.121.134;23.206.121.137;23.206.121.139;23.206.121.142;23.206.121.145;23.206.121.146;23.206.121.151;23.206.121.152,443,https://tiktokv.com,是-建议US 美国（ByteDance 国际版）,是-CN特别敏感,"TikTok对CN/HK锁区,含SIM/地区检测类限制,需美区等干净出口；IP为CDN/任cast动态解析结果，仅供参考"
+DE 德国,自媒体/社交,图文社交,Mastodon,mastodon.social,151.101.1.55;151.101.129.55;151.101.193.55;151.101.65.55;2a04:4e42:200::311;2a04:4e42:400::311;2a04:4e42:600::311;2a04:4e42::311,443,https://mastodon.social,是-建议DE 德国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+FR 法国,自媒体/社交,图文社交,Dailymotion,dailymotion.com,195.8.215.144;195.8.215.148,443,https://dailymotion.com,是-建议FR 法国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,图文社交,Bluesky,bsky.app,3.148.142.2;3.150.227.41;77.114.39.46,443,https://bsky.app,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,图文社交,Medium,medium.com,162.159.152.4;162.159.153.4;2606:4700:7::a29f:9804;2606:4700:7::a29f:9904,443,https://medium.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,图文社交,Patreon,patreon.com,104.16.24.14;104.16.25.14;2606:4700::6810:180e;2606:4700::6810:190e,443,https://patreon.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,图文社交,Quora,quora.com,162.159.152.17;162.159.153.247,443,https://quora.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,即时通讯,Signal,signal.org,104.18.10.47;104.18.11.47;2606:4700::6812:a2f;2606:4700::6812:b2f,443,https://signal.org,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,图文社交,Substack,substack.com,104.18.37.200;172.64.150.56;2606:4700:4401::ac40:9638;2606:4700:4404::6812:25c8,443,https://substack.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,图文社交,Vimeo,vimeo.com,162.159.128.61;162.159.138.60,443,https://vimeo.com,是-建议US 美国,未核实,IP为CDN/任cast动态解析结果，仅供参考
+US 美国,自媒体/社交,图文社交,Zoom,zoom.us,170.114.52.2;2407:30c0:182::aa72:3402,443,https://zoom.us,是-建议US 美国,未核实,"IP为CDN/任cast动态解析结果，仅供参考;标签补核2026-12-17:Loyalsoldier proxy-list收录(zoom.us),按proxy-list依据定gfw_lock=是"
+KR 韩国,自媒体/社交,即时通讯,KakaoTalk,kakaotalk.com,211.183.223.11;121.53.221.97;211.183.211.19,443,https://kakaotalk.com,未核实,未核实,IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw/proxy/direct三表均未收录
+TW 台湾,自媒体/社交,论坛/问答,PTT,ptt.cc,140.112.172.4;140.112.172.2;140.112.172.3;140.112.172.11;140.112.172.5;140.112.172.1,443,https://ptt.cc,是-建议TW 台湾,是,锁区类型:审查/封锁；CN敏感/锁区服务，须用对应地区出口；IP为CDN/任cast动态解析结果，仅供参考;标签核查2026-12-17:Loyalsoldier release gfw.txt收录(ptt.cc)
