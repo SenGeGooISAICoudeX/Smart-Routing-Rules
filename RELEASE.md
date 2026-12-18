@@ -1,24 +1,20 @@
 <!--
-  RELEASE.md - publish record for the downstream public node.
-  Updated by the publishing agent at every G-PUB publish.
-  Never hand-edit dist/; rebuild privately and republish.
+  RELEASE.md - publish record of the downstream node. Every publish
+  appends one entry: date, private source commit, counts,
+  verification evidence. Entries are append-only; rollback is a new
+  entry under a new monotonic version, never an edit of history.
 -->
-# Release Notes
+# Release Record
 
-## 2026-12-17 - Downstream redesign publish
+Current served version: downstream distribution node, rebuilt
+2026-12-17. Archive 612 entries (gfw_lock 324/108/180, cn_lock
+70/106/436), rules 14 groups/349 unique. Three-core verification
+PASS in developer repository (Mihomo v1.19.35, Xray v26.11.9,
+sing-box 1.14.9/1.12.22). Encrypted core demo package sealed with
+age and signed by AICoudeX-Hub (owner: AICoudeX-Hub); ciphertext
+displayed in `encrypted/`, decryption only in developer repo.
 
-- Architecture correction: this repository is now a pure
-  distribution node. Development sources (scripts,
-  custom-rules, templates) and build workflows were removed;
-  definitions and compilation live in the private development
-  repository, artifacts are published through a one-way gate.
-- Artifacts: dist three-client subscriptions, per-group rule
-  providers/rule sets, BUILD_MANIFEST; data-archive public
-  edition 612 entries (gfw_lock yes 324 / no 108 /
-  unverified 180; cn_lock yes 70 / no 106 / unverified 436);
-  custom rule entries 349 unique across 14 groups.
-- Core verification at build: Mihomo v1.19.35 PASS,
-  sing-box 1.14.9 and 1.12.22 PASS, Xray v26.11.9 PASS.
-- Update cadence, honestly: publishes are performed from the
-  private side; daily automation moves to the private
-  scheduler and is not claimed live until verified.
+Publish protocol: receive -> verify signature/version/freshness ->
+atomic publish -> subscription serving -> health monitor ->
+rollback by republishing previous good package under new version.
+Definition: `DOC-docs/DOC-how-downstream-runs.md`.

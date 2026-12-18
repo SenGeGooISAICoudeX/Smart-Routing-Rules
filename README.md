@@ -1,57 +1,68 @@
 <!--
-  Smart-Routing-Rules - downstream public distribution node.
-  This repository contains compiled subscription artifacts only.
-  Definitions, build scripts and maintenance live in the private
-  development repository; artifacts are published here through a
-  one-way gate. Do not edit dist/ by hand.
+  README.md - public downstream distribution node.
+  This repository is the HAND, not the brain. Everything here is
+  produced by the private developer repository
+  Smart-Routing-Rules-N8N-OAHubDevStudio and crosses the one-way
+  gate G-PUB (out only, never in). Definitions, rules, encryption
+  and decryption live in the developer repository; this file only
+  defines how the downstream loads, verifies, publishes and
+  displays the product. English main text; a short Chinese import
+  layer is kept for end users (documented exception).
 -->
-# Smart-Routing-Rules
+# Smart-Routing-Rules - Downstream Distribution Node
 
-Compiled multi-client smart-routing subscriptions with
-anti-leak DNS, for Mihomo (Clash Meta), sing-box and
-v2rayN (Xray-core). This is a distribution node: artifacts are
-built and verified privately, then published here. There is no
-development code in this repository by design.
+Multi-client smart-routing subscription skeletons with zero-leak
+DNS for Mihomo (Clash Meta), sing-box and v2rayN (Xray-core).
+Node-less by design: import, then inject your own nodes. This
+project never ships nodes, subscription tokens or credentials.
 
-## Subscription endpoints
+## What this repository is (and is not)
 
-Base: `https://raw.githubusercontent.com/SenGeGooISAICoudeX/Smart-Routing-Rules/main/dist/subscriptions/`
+- IS: the downstream distribution node. It loads artifacts
+  produced by the private developer repository, verifies their
+  AICoudeX-Hub signature and freshness, publishes subscription
+  endpoints, displays the encrypted core package, and monitors
+  health with rollback.
+- IS NOT: a development repository. No core code, no compile
+  scripts, no keys, no decryption, no obfuscation here. Core
+  technology, data and code stay encrypted in the developer
+  repository; only ciphertext + signature are displayed here, so
+  copying this repository does not yield the core.
 
-| Client | File | Import |
-|---|---|---|
-| Mihomo / Clash Meta | `mihomo-smart-routing.yaml` | Import as profile/subscription URL |
-| sing-box | `singbox-smart-routing.json` | Import as remote profile |
-| v2rayN (Xray) | `v2rayn-smart-routing.json` | Import routing rules |
-| v2rayN DNS | `v2rayn-dns.json` | Import DNS settings |
-| Index | `index-base64.txt` | Endpoint index |
+## How it runs (summary; full definition in DOC-docs)
 
-Per-group rule providers / rule sets live under
-`dist/subscriptions/rules/mihomo/` and
-`dist/subscriptions/rules/singbox/` and are referenced by the
-main profiles automatically.
+```mermaid
+flowchart LR
+  DEV["Private developer repo<br/>compile + encrypt + sign"] -->|"G-PUB one-way<br/>out only, never in"| RECV["Public n8n: Receive"]
+  RECV --> VER["Verify signature,<br/>version, freshness"]
+  VER --> PUB["Publish dist +<br/>RELEASE record"]
+  PUB --> SUB["Subscription endpoints<br/>Mihomo / sing-box / v2rayN"]
+  PUB --> HEALTH["Health monitor"]
+  HEALTH -->|"red: stop, keep<br/>previous good"| RB["Rollback = republish<br/>previous good package"]
+```
 
-## Honest scope
+Full run definition: `DOC-docs/DOC-how-downstream-runs.md`.
+Public n8n node sets: `N8N-workflow-structure/`.
+Encrypted product display: `encrypted/README.md`.
+Rules for AI agents working here: `AIM-ai-maintenance/`.
 
-- Node-less skeleton: no proxy nodes are included. Inject your
-  own nodes into the proxy groups after import.
-- Upstream rule sets (advertising/privacy/CN lists) are
-  referenced remotely and update in the client.
-- Verified at publish time with Mihomo, sing-box and Xray
-  core config checks; see `RELEASE.md` and
-  `dist/BUILD_MANIFEST.md` for counts and hashes.
-- `data-archive/` is the public archive edition (612 entries,
-  `gfw_lock` / `cn_lock` tags) for reference.
+## Subscription import
 
-## 中文导入说明
+Import the raw subscription URL for your client from `dist/`
+(Mihomo YAML, sing-box JSON, v2rayN routing/DNS sets), then add
+your own nodes and select groups. Rule priority, DNS anti-leak
+and region-lock handling are compiled upstream; do not hand-edit
+generated artifacts here - changes are made in the developer
+repository and republished through the gate.
 
-- Mihomo / Clash Meta：复制上表 Mihomo 文件的 raw 链接，
-  在客户端以订阅/配置 URL 导入，再把自己的节点填入代理组。
-- sing-box：以远程配置导入 `singbox-smart-routing.json`。
-- v2rayN：导入 `v2rayn-smart-routing.json` 路由规则与
-  `v2rayn-dns.json` DNS 设置。
-- 本仓库只有编译产物，没有节点；更新由私有开发侧发布，
-  订阅链接保持不变，客户端刷新即可。
+中文导入说明：按你的客户端导入 `dist/` 下对应订阅链接，再注入
+自己的节点选组即可；产物由开发者仓库编译发布，请勿手改。
 
-## License
+## Integrity
 
-MIT. Attribution: SenGeGooISAICoudeX.
+Every publish is recorded in `RELEASE.md` with the private
+source commit, counts (archive 612, rules 14 groups/349) and
+verification evidence. Certificate owner: AICoudeX-Hub
+(`certs/`). A package with a bad signature, non-monotonic
+version or stale freshness is rejected whole; the previous good
+version keeps serving.

@@ -1,15 +1,16 @@
-# Encrypted Core Packages
+<!--
+  encrypted/README.md - encrypted product display. Ciphertext only.
+-->
+# Encrypted Core Package - Display Only
 
-Core technology, data and code are published only as age ciphertext,
-signed by certificate AICoudeX-Hub (see ../certs/). No plaintext core
-exists in this repository.
+This folder displays the sealed core package (`*.age`) and its
+AICoudeX-Hub signature. Core technology, data and code were
+encrypted in the private developer repository; decryption also
+happens only there. This public repository holds no keys and
+cannot decrypt - copying it does not yield the core.
 
-- `core-demo.json.age` - demonstration core manifest, age armored.
-  Ciphertext SHA256: `d3f5ba709cab36f82d7901ac0e9f3a9088ad42d6651a65239070c37acf61fb0e`
-- `core-demo.json.age.sig.b64` - detached Ed25519 signature (base64)
-  over the ciphertext.
-- Age recipient public key: `age17trmu986m2v2p6j8ncj73v4q76gzjhdd4vtpgkkz8cxqjas9fq4qeurzap`
-
-Authorized receivers verify the signature with the public certificate,
-then decrypt with the identity held in secure storage (never in repo).
-Verification or decryption failure = loud stop, no fallback.
+Verify integrity: check the signature against the pinned public
+certificate in `../certs/` (owner: AICoudeX-Hub) and the manifest
+version/freshness in `../RELEASE.md`. A bad signature or stale
+version means reject the package whole and keep the previous
+good version serving. Obfuscation is not adopted in this project.
