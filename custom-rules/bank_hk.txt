@@ -1,9 +1,0 @@
-# 银行 - 香港银行 -> 代理香港节点 (HK)
-
-domain:hsbc.com.hk
-domain:hangseng.com
-domain:bochk.com
-domain:hkbea.com
-domain:za.group
-domain:airstarbank.com
-domain:mox.com
