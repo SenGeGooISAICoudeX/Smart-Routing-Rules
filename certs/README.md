@@ -1,5 +1,9 @@
 # Certificate AICoudeX-Hub
 
+- Certificate owner: AICoudeX-Hub (owner-defined 2026-12-17),
+  belonging to the SenTWang project. AICoudeX-Hub is the certificate
+  owner; no other party may claim, rotate or revoke it without the
+  project owner.
 - Purpose: sign encrypted core packages published to the public
   downstream repository; receivers verify authenticity before decrypting.
 - Algorithm: Ed25519, self-signed X.509, CN=AICoudeX-Hub,
