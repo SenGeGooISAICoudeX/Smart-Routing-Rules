@@ -1,183 +1,57 @@
-
+<!--
+  Smart-Routing-Rules - downstream public distribution node.
+  This repository contains compiled subscription artifacts only.
+  Definitions, build scripts and maintenance live in the private
+  development repository; artifacts are published here through a
+  one-way gate. Do not edit dist/ by hand.
+-->
 # Smart-Routing-Rules
 
-基于自定义业务规则构建、并远程引用上游广告/隐私规则集的多客户端智能路由与防 DNS 泄漏订阅方案，支持 **v2rayN (Xray-core)**、**Mihomo (Clash Meta)** 与 **Sing-box**，每 24 小时自动同步与更新。
+Compiled multi-client smart-routing subscriptions with
+anti-leak DNS, for Mihomo (Clash Meta), sing-box and
+v2rayN (Xray-core). This is a distribution node: artifacts are
+built and verified privately, then published here. There is no
+development code in this repository by design.
 
-## 🛡️ 核心分流架构
+## Subscription endpoints
 
-- **🔒 黄金优先级与严格锁区**：Google、OpenAI、Anthropic、其他海外 AI 与美区社交服务优先匹配美国出口策略，降低跨区风控与地区限制风险。
-- **🏦 金融与分国别银行**：独立划分交易平台、数字银行及美/港/英（GB/SG/HK）等银行分流策略，避免金融业务混入通用延迟测速组引发异常校验。
-- **🌐 国内直连与防泄漏 DNS**：CN 域名/IP 与私有网段直连，流媒体与通用流量走分流/延迟优选组，配合加密 DNS 与端口劫持收敛解析路径，减少 DNS 泄漏。
-- **⚙️ 全自动流水线**：
-  1. 定时下载并内容校验上游规则源（`scripts/pull_upstream.py`，缓存不入仓）；产物通过远程 rule-provider / rule_set 引用上游广告、隐私、劫持规则集，客户端自行更新
-  2. 解析、清洗、去重 `custom-rules/`（含独立 Microsoft 全家桶规则），重叠/非法条目直接使构建失败，输出中间态与体检报告至 `build-cache/`
-  3. 结合 `templates/`（Mihomo、Sing-box、v2rayN DNS 模板）构建多端规则与配置，通过质量门禁校验并回写至 `dist/` 与 `dist/subscriptions/`
+Base: `https://raw.githubusercontent.com/SenGeGooISAICoudeX/Smart-Routing-Rules/main/dist/subscriptions/`
 
-## 📡 客户端接入指南
+| Client | File | Import |
+|---|---|---|
+| Mihomo / Clash Meta | `mihomo-smart-routing.yaml` | Import as profile/subscription URL |
+| sing-box | `singbox-smart-routing.json` | Import as remote profile |
+| v2rayN (Xray) | `v2rayn-smart-routing.json` | Import routing rules |
+| v2rayN DNS | `v2rayn-dns.json` | Import DNS settings |
+| Index | `index-base64.txt` | Endpoint index |
 
-### 第一步：配置基础 Geo / Ruleset 来源（按客户端分别配置）
+Per-group rule providers / rule sets live under
+`dist/subscriptions/rules/mihomo/` and
+`dist/subscriptions/rules/singbox/` and are referenced by the
+main profiles automatically.
 
-以下来源属于客户端全局更新源，与本仓库的路由规则订阅 URL 是不同设置。v2rayN/Xray 使用 Geo 文件；sing-box 使用 `.srs` ruleset。
+## Honest scope
 
-1. **Geo 文件（v2rayN / Xray 的 `geoip.dat`、`geosite.dat`）**：来源必须指向具体文件，不能填目录地址。在 v2rayN 的 Geo 文件更新设置中分别填入：
+- Node-less skeleton: no proxy nodes are included. Inject your
+  own nodes into the proxy groups after import.
+- Upstream rule sets (advertising/privacy/CN lists) are
+  referenced remotely and update in the client.
+- Verified at publish time with Mihomo, sing-box and Xray
+  core config checks; see `RELEASE.md` and
+  `dist/BUILD_MANIFEST.md` for counts and hashes.
+- `data-archive/` is the public archive edition (612 entries,
+  `gfw_lock` / `cn_lock` tags) for reference.
 
-```text
-https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geoip.dat
-https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat
-```
+## 中文导入说明
 
-2. **sing-box ruleset（`.srs` 远程规则集）**：无需另行配置。本仓库的 sing-box 配置已内置 7 条 MetaCubeX remote rule_set（具体 `.srs` 文件地址），导入后核心会自动下载更新；sing-box 没有「填目录自动找文件」的机制，不要填目录地址。
+- Mihomo / Clash Meta：复制上表 Mihomo 文件的 raw 链接，
+  在客户端以订阅/配置 URL 导入，再把自己的节点填入代理组。
+- sing-box：以远程配置导入 `singbox-smart-routing.json`。
+- v2rayN：导入 `v2rayn-smart-routing.json` 路由规则与
+  `v2rayn-dns.json` DNS 设置。
+- 本仓库只有编译产物，没有节点；更新由私有开发侧发布，
+  订阅链接保持不变，客户端刷新即可。
 
-> Geo 文件更新不替代第二步的路由规则订阅，也不会修改 v2rayn-dns.json。
+## License
 
-### 第二步：按核心导入本仓库配置（`main` 分支 Raw URL）
-
-以下链接是**本仓库构建生成的规则/配置文件**，不是 Mihomo、sing-box、Xray 或 v2rayN 核心程序下载地址。请按你实际使用的核心选择对应格式；不同格式不能互相替代。
-
-#### Mihomo / Clash Meta 核心
-
-- **Mihomo 规则配置（YAML，无节点骨架，需注入自有节点，见第三步）**：[mihomo-smart-routing.yaml](https://raw.githubusercontent.com/SenGeGooISAICoudeX/Smart-Routing-Rules/main/dist/subscriptions/mihomo-smart-routing.yaml)
-
-```text
-https://raw.githubusercontent.com/SenGeGooISAICoudeX/Smart-Routing-Rules/main/dist/subscriptions/mihomo-smart-routing.yaml
-```
-
-#### sing-box 核心
-
-- **sing-box 规则配置（JSON，无节点骨架，需注入自有节点，见第三步）**：[singbox-smart-routing.json](https://raw.githubusercontent.com/SenGeGooISAICoudeX/Smart-Routing-Rules/main/dist/subscriptions/singbox-smart-routing.json)
-
-```text
-https://raw.githubusercontent.com/SenGeGooISAICoudeX/Smart-Routing-Rules/main/dist/subscriptions/singbox-smart-routing.json
-```
-
-#### Xray 核心（通过 v2rayN 等客户端加载）
-
-- **v2rayN / Xray 路由规则（JSON）**：[v2rayn-smart-routing.json](https://raw.githubusercontent.com/SenGeGooISAICoudeX/Smart-Routing-Rules/main/dist/subscriptions/v2rayn-smart-routing.json)
-
-```text
-https://raw.githubusercontent.com/SenGeGooISAICoudeX/Smart-Routing-Rules/main/dist/subscriptions/v2rayn-smart-routing.json
-```
-- **v2rayN DNS 配置（独立配置，按需导入）**：[v2rayn-dns.json](https://raw.githubusercontent.com/SenGeGooISAICoudeX/Smart-Routing-Rules/main/dist/subscriptions/v2rayn-dns.json)
-
-```text
-https://raw.githubusercontent.com/SenGeGooISAICoudeX/Smart-Routing-Rules/main/dist/subscriptions/v2rayn-dns.json
-```
-
-> v2rayN 是客户端，Xray 是它可使用的核心之一。上面的路由 JSON 是客户端规则配置，不是 Xray 核心二进制文件；DNS JSON 也需按仓库说明在 v2rayN 的相应 DNS 设置入口导入。
-
-#### 订阅索引与构建信息
-
-- **Base64 订阅索引**：[index-base64.txt](https://raw.githubusercontent.com/SenGeGooISAICoudeX/Smart-Routing-Rules/main/dist/subscriptions/index-base64.txt)
-- **构建清单（SHA-256 与统计）**：[BUILD_MANIFEST.md](https://raw.githubusercontent.com/SenGeGooISAICoudeX/Smart-Routing-Rules/main/dist/BUILD_MANIFEST.md)
-
-### 故障排查：v2rayN 切换后延迟为 -1
-
-如果切换到本规则后 v2rayN 日志出现 `geosite-category-news` 返回 `404 Not Found`，请更新订阅并确认规则列表不再包含 `geosite:category-news`。该标签已从通用海外规则中移除。其他 `geosite-*` 下载失败时，请依据日志中的第一个 `FATAL` 错误检查对应远程规则集；后续 `context canceled` 通常是路由初始化中止后的连带错误。
-
-### Microsoft 全家桶规则
-
-`custom-rules/microsoft_proxy.txt` 单独维护 Microsoft Store、Windows Update、Microsoft 365、OneDrive、Outlook、Teams、Xbox、Azure 等域名。构建时，v2rayN 的该组规则使用 `proxy` 出站；Mihomo 与 sing-box 则交给配置中的 `🚀 延迟最低代理` 策略组，由客户端当前选中的节点承载。该规则不包含阻断动作；若要改为直连，应在客户端对应策略中另行调整。修改此文件后运行 Step 2 构建工作流，再更新对应客户端订阅，规则才会生效。
-
-### 第三步：导入与启用建议
-
-* **v2rayN / Xray**：在路由设置中导入 `v2rayn-smart-routing.json`，域名解析策略建议选择 `IPIfNonMatch`，并按需结合 `v2rayn-dns.json` 配置防泄漏 DNS 与出站标签。规则的出站标签为 `proxy` / `direct` / `block`，与 v2rayN 当前节点的出站对应即可，无需注入节点。
-* **Mihomo**：本配置是**无节点规则骨架**（无 `proxies` / `proxy-providers`），策略组使用 `include-all: true` 自动纳入外部节点。单独订阅导入后组内为空，必须注入自有节点：用客户端的订阅合并/覆写（Merge/Override）功能把你的节点订阅与本配置合并，节点会被 `🚀 延迟最低代理` 等组自动纳入，美国/香港/英国组按节点名关键词（us/美、hk/港、gb/uk/sg 等）自动过滤——节点命名不含地区关键词时对应组为空，需改名或调整 filter。
-* **sing-box**：同样是**无节点骨架**。把你的节点 outbounds 填入 `⚡ 自动测速`（urltest）的 `outbounds` 列表（默认只有 `direct` 兜底保证可启动，注入后替换或保留），并把美国节点 tag 填入 `🇺🇸 美国强制出口` selector（默认只有 `block`）；其余 selector 已引用上述组，无需改动。可用订阅转换工具生成节点 outbounds 后合并。
-* **广告/隐私拦截**：Mihomo 通过 rule-providers 远程引用 blackmatrix7 Advertising/Privacy/Hijacking 与 anti-AD（首次加载需下载约 15MB，移动端注意流量与内存）；sing-box 通过 MetaCubeX `category-ads-all` rule_set 类目级拦截（覆盖小于 Mihomo 全量版）；v2rayN 使用 `geosite:category-ads-all`。三端覆盖量级不同，属已知差异。
-* **TUN**：Mihomo 与 sing-box 配置内已默认开启 TUN，导入前确认与本机其他代理/VPN 不冲突，并按客户端要求授予权限。
-
-## 🧭 核心 / 内核与客户端官方入口
-
-先区分两层：**核心（Core）负责协议连接、DNS 与规则执行；客户端（GUI）负责导入配置、选择节点和管理核心。** 有些应用内置核心，有些允许切换核心。订阅能否直接导入取决于客户端和订阅格式，请以各项目文档为准。
-
-### 核心 / 内核（Core）
-
-| 核心 | 主要生态 / 用途 | 官方项目 |
-| --- | --- | --- |
-| Mihomo（原 Clash Meta 内核） | Clash / Mihomo YAML、代理组与规则 | [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo) |
-| sing-box | 通用代理平台与配置核心 | [SagerNet/sing-box](https://github.com/SagerNet/sing-box) |
-| Xray-core | v2rayN、v2rayNG 等客户端可使用的核心之一 | [XTLS/Xray-core](https://github.com/XTLS/Xray-core) |
-| v2fly-core（V2Ray） | V2Ray 协议核心；与 Xray 是不同项目 | [v2fly/v2ray-core](https://github.com/v2fly/v2ray-core) |
-
-> **v2rayN 是图形客户端，不是核心。** v2rayN 可管理 Xray、sing-box 等核心；v2rayNG 是 Android 客户端。不要把客户端仓库和核心仓库混为一谈。
-
-### Clash / Mihomo 客户端
-
-| 平台 | 客户端 | 官方入口 |
-| --- | --- | --- |
-| Windows / macOS / Linux | Clash Verge Rev | [官方 GitHub 仓库](https://github.com/clash-verge-rev/clash-verge-rev) |
-| Android | Clash Meta for Android（CMFA） | [官方 GitHub 仓库](https://github.com/MetaCubeX/ClashMetaForAndroid) |
-| iPhone / iPad / macOS / Apple TV | Clash Client（Apple 平台） | [官方 GitHub 仓库](https://github.com/ProjectClash/Clash-Client) |
-| OpenWrt 路由器 | OpenClash | [官方 GitHub 仓库](https://github.com/vernesong/OpenClash) |
-| Windows / macOS / Linux / Android | FlClash | [官方 GitHub 仓库与各平台发布](https://github.com/concord-net/FlClash) |
-
-> “Clash OS”目前无法对应到可核实的官方独立客户端项目。如果你指的是 Clash for macOS，可使用上表中的 Clash Verge Rev、FlClash 或 Apple 平台 Clash Client。Clash iOS 对应 Clash Client。
-
-### v2rayN / V2Ray 客户端
-
-| 平台 | 客户端 | 官方入口 |
-| --- | --- | --- |
-| Windows / Linux / macOS | v2rayN | [官方 GitHub 仓库](https://github.com/2dust/v2rayN) |
-| Android | v2rayNG | [官方 GitHub 仓库](https://github.com/2dust/v2rayNG) |
-
-### sing-box 客户端
-
-| 平台 | 客户端 / 项目 | 官方入口 |
-| --- | --- | --- |
-| Android | sing-box for Android | [官方 GitHub 仓库](https://github.com/SagerNet/sing-box-for-android) |
-| iOS / macOS / tvOS | sing-box for Apple | [官方 GitHub 仓库](https://github.com/SagerNet/sing-box-for-apple) |
-| Windows（实验性） | sing-box for Desktop | [官方 GitHub 仓库](https://github.com/SagerNet/sing-box-for-desktop) |
-
-### Throne 客户端
-
-| 平台 | 客户端 | 官方入口 |
-| --- | --- | --- |
-| Windows / macOS / Linux | Throne | [官方 GitHub 仓库](https://github.com/throneproj/Throne) |
-| Android | Throne for Android | [官方 GitHub 仓库](https://github.com/throneproj/ThroneForAndroid) |
-
-### 高端 / 付费代理客户端
-
-以下项目通常以 Apple 平台为主，具体售价、可用地区与系统兼容性可能变化，请打开官方页面确认。它们是代理客户端/网络工具，不提供代理节点或订阅服务。
-
-| 平台 | 软件 | 官方入口 |
-| --- | --- | --- |
-| macOS / iPhone / iPad / Apple TV | Surge（Mac 与 iOS/tvOS 版本分别授权） | [Surge 官方网站](https://nssurge.com/) · [iOS App Store](https://apps.apple.com/us/app/surge-5/id1442620678) |
-| iPhone / iPad / Apple TV | Quantumult X | [App Store 官方页面](https://apps.apple.com/us/app/quantumult-x/id1443988620) · [官方文档](https://quantumult.app/x/) |
-| iPhone / iPad / Apple TV | Loon | [App Store 官方页面](https://apps.apple.com/us/app/loon/id1373567447) · [官方文档](https://nsloon.app/docs/intro) |
-| iPhone / iPad / Apple TV | Shadowrocket | [App Store 官方页面](https://apps.apple.com/us/app/shadowrocket/id932747118) |
-| iPhone / iPad / Apple TV | Stash | [Stash 官方页面](https://stash.ws/ios) |
-
-> Surge、Quantumult X、Loon、Shadowrocket 与 Stash 的链接指向官方开发者网站、文档或 App Store 条目；这些软件不是 GitHub 开源项目。App Store 搜索不到时，请核对 Apple ID 商店地区与开发者名称。
-
-## 📁 目录结构
-
-* `custom-rules/`：自定义分流规则文件，包括独立的 `microsoft_proxy.txt`
-* `templates/`：Mihomo、Sing-box 与 v2rayN DNS 模板
-* `scripts/`：合并校验、多端构建、订阅聚合与质量门禁 Python 脚本
-* `.github/workflows/`：24 小时自动拉取上游与自动构建发布工作流
-* `build-cache/`：中间规则清单、交集检查与合并体检报告
-* `dist/` 与 `dist/subscriptions/`：各客户端构建产物与对外订阅文件
-
-## 🧭 维护入口
-
-项目目录、规则源、构建脚本和自动化工作流的维护约定见 [本地维护指南](docs/maintenance.md)。
-
-仓库架构和维护路径可在 GitHub 中查看 [维护思维导图](docs/mindmap.md)。后续 Codex 会话还可读取仓库根目录的 `AGENTS.md`，直接按项目约定开展工作。
-
-目录补充：`docs/` 保存维护说明与项目导图；`AGENTS.md` 保存仓库级 Codex 协作约定。构建校验会比较自定义规则源与合并缓存的 SHA-256，并逐条核对 Microsoft 规则在各客户端产物及订阅中的路由。提交规则或构建代码到 main 后，GitHub Actions 会自动重建并发布订阅。
-
-## 🙏 致谢
-
-* **🌍 上游规则仓库维护者**（如 `blackmatrix7`、Loyalsoldier、DustinWin 等）：感谢长期高质量维护与高频更新的规则生态，为分流体系提供坚实基础。
-* **🤖 OpenAI**：感谢 OpenAI 与 ChatGPT 在问题分析、规则排查和文档完善过程中的协助。
-* **🔎 Google**：感谢稳定的基础设施、开源工具链与检索支持，助力跨平台规则调研与自动化验证落地。
-* **✨ Gemini**：感谢在目录规划、合并/构建/校验脚本编写与调试、模板语法排障以及文档梳理过程中的全程协同支持。
-
-## 🚀 后续优化与求指点
-
-欢迎各位大佬在 Issue 或实践中指正与赐教，重点关注方向包括：
-
-1. **🎯 节点匹配鲁棒性**：多订阅源下不同节点命名风格（国家简码、emoji、倍率标识等）对地区/银行策略组的匹配稳定性。
-2. **⚡ 规则体积与客户端性能**：随规则规模增长，移动端与桌面端在内存占用、加载速度与远程规则集（SRS / Rule-Provider）之间的平衡。
-3. **🧩 规则交集与兜底精细化**：高优先级锁区/银行规则与直连、通用分流之间的交集判定与兜底策略细化。
-4. **🏷️ 发布与版本管理**：后续是否结合 GitHub Release / Tag 建立版本快照与变更记录。
+MIT. Attribution: SenGeGooISAICoudeX.
